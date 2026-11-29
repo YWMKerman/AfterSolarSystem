@@ -54,6 +54,7 @@ ASS balances performance and visual effects so that low-performance computers ca
 - KerbalKonstructs
 - FerramAerospaceResearch
 - Principia
+- Kerbalism
 
 ### ***AfterSolarSystem is not compatible with the following mods***
 - External visual mods (RVE, RSSVE, EVO, etc.)
@@ -97,11 +98,11 @@ But I suggest that your hardware environment needs to meet the following require
 ![Venus](https://github.com/user-attachments/assets/c6bd1816-c96a-423e-b975-3a63df90e46d)
 ## ***Questions and Answers***
 
-### **Q: Isn’t the Sun’s lifetime about 10 billion years? Why does AfterSolarSystem start at around 7 billion years in the future?**
+### **Q: Isn’t the Sun’s lifetime about 10 billion years? Why does AfterSolarSystem start at around 6.1 billion years in the future?**
 
 A: The often-quoted “10 billion year lifetime” refers only to the Sun’s main-sequence phase, when it steadily fuses hydrogen into helium. After this, the Sun enters new evolutionary stages—subgiant, red giant, and asymptotic giant branch (AGB)—before finally becoming a white dwarf. These later phases together last only a fraction of the Sun’s total lifetime, but they are also the most dramatic and transformative.
 
-In AfterSolarSystem, the setting begins roughly 7 billion years in the future, when the Sun has just left the subgiant phase and entered the early red giant phase. This provides a balance between realism and gameplay: the inner planets are already scorched, while icy moons and dwarf planets become more dynamic, but the Sun has not yet reached its extreme AGB stage that would make the game unplayable
+In AfterSolarSystem, the setting begins roughly 6.1 billion years in the future, when the Sun has just left the subgiant phase and entered the early red giant phase. This provides a balance between realism and gameplay: the inner planets are already scorched, while icy moons and dwarf planets become more dynamic, but the Sun has not yet reached its extreme AGB stage that would make the game unplayable
 
 
 
