@@ -125,6 +125,17 @@ In AfterSolarSystem, the setting begins roughly 6.1 billion years in the future,
 For these reasons, ASS focuses on the Sun's subgiant phase. Mercury is heating rapidly, but most of its surface remains solid rock. Europa, Ganymede, and Callisto have developed thin atmospheres above their still-frozen terrain. Titan's former methane lakes have dried up, while some of Triton's nitrogen ice has melted into scattered small lakes among the ice plains. These different responses to an evolving Sun give each destination its own character and offer a varied setting for exploration.
    
 
+### **Q: Why is Jupiter becoming pale or white in ASS, while Saturn still looks yellow-orange?**
+
+A: The difference comes from how their clouds respond to the brightening Sun. In Sudarsky's models, cool **Class I** giants have upper ammonia clouds; the original paper places them at effective temperatures below roughly **150 K**. Warmer **Class II** models, represented by an effective temperature around **250 K** in that study, have gaseous ammonia and clouds dominated by condensed water, especially water ice. With sufficient cloud cover and little absorbing haze, these water clouds can produce a very high visible reflectivity. This is the basis for the pale appearance used in ASS. See [Sudarsky, Burrows & Pinto (2000)](https://arxiv.org/abs/astro-ph/9910504) and the [overview of Sudarsky's gas giant classification](https://en.wikipedia.org/wiki/Sudarsky%27s_gas_giant_classification).
+
+**Jupiter in ASS is depicted as moving toward a Class II-like appearance.** Being closer to the Sun, it receives stronger solar heating than Saturn. Its upper ammonia clouds are becoming less extensive, bright water-cloud bands are more prominent, and the familiar reddish belts are fading. Cooler polar regions still retain some ammonia clouds, making this a gradual transition in the mod's setting.
+
+**Saturn remains in a colder, ammonia-cloud regime.** Its cool outer atmosphere is around **134 K** in ASS, and the mod retains pale ammonia-ice clouds beneath yellow-orange haze. The orange tint comes from the influence of haze and trace coloring substances, rather than being the intrinsic color of pure ammonia ice. Saturn therefore does not need to undergo the same visible transformation at the same time as Jupiter.
+
+These classes describe broad atmospheric regimes. Cloud formation depends on the temperature and pressure throughout the atmosphere, while cloud thickness, particle size, and haze affect the resulting color. Present-day Class I giants can already have water clouds deeper beneath their ammonia clouds; the change concerns which clouds dominate the visible appearance. ASS uses this theory to guide its future setting, with the exact timing, colors, and surviving polar ammonia clouds remaining part of the mod's interpretation. The atmospheric structure is discussed further in [Sudarsky, Burrows & Hubeny (2003)](https://arxiv.org/abs/astro-ph/0210216).
+
+
 ## ***Contact Details***
 
 - [Twitter（X）](https://x.com/SkySnow_01)
