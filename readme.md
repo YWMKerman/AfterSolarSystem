@@ -12,10 +12,15 @@ _<p align="right">- 《夜空中最亮的星》 </p>_
 
   `AfterSolarSystem` (`ASS` for short) This is a KSP plugin that allows you to witness the last glorious moment of the sun in a parallel montage method, and also a fan work of `RealSolarSystem` and `BeforeSolarSystem`.
 
-  In the timeline of `AfterSolarSystem`, the sun has just left the Subgiant stage and enters the red giant stage, At this time, Jupiter has entered the habitable zone. There are four Galilean moons around Jupiter, three of which are covered with thick ice. But now the sun has changed everything here.  But unfortunately, Europa's mass is too small, and it cannot firmly absorb those gases. Therefore, Europa's atmosphere quickly became extremely thin due to the solar wind, and it became a hot and a wet world; and a little further Ganymede, because the evaporation of ice and liquid water has also made its atmosphere thicker, Ganymede has therefore formed a small greenhouse world; and the farther away Callisto, everything seems to be just right, with Pleasant temperatures, and liquid water Oceans, Lake...    
-However, The journey does not stop at the Galilean satellites. Farther away from the solar system, Titan, once known as the most Earth-like Moon in the solar system, is also undergoing earth-shaking changes under the influence of the sun. As the temperature rises, the evaporation of methane and the intensification of weather activities gradually sow the seeds of life there...
+  `AfterSolarSystem` is set roughly 6.1 billion years in the future, with the Sun in its subgiant phase. As it expands and grows brighter, increasing solar heating is beginning to transform the icy worlds of the outer solar system.
 
-Although you feel that you have traveled far, the influence of the sun goes far beyond this. In the more distant borders of the solar system, where the sun cannot shine, beyond the orbit of Neptune, there are many TNOs (Trans-Neptunian Objects). For a long time, there have been many solid gases on the surface of those TNOs, and now they are slowly sublimating into the atmosphere, which seems to add a touch of vitality to the distant and dark world...
+As warming releases volatiles from the ice, Europa, Ganymede, and Callisto have begun to develop thin atmospheres. Their surfaces remain cold and frozen, marked by fractures, troughs, and ancient impact scars. Europa's weakening geological activity leaves its surface rougher and less frequently renewed, while Ganymede and Callisto retain vast expanses of ice and rock beneath their tenuous skies.
+
+Farther out, Titan's former methane lakes have evaporated as temperatures rise, leaving dry lakebeds, ancient shorelines, and channels that preserve evidence of past liquid flows. Methane released into its atmosphere contributes to a changing climate, but the surface remains deeply cold and its water ice is still frozen.
+
+Around Neptune, warming has begun to melt some of Triton's nitrogen ice. Small, scattered lakes of liquid nitrogen occupy a few low-lying depressions among its broad, smooth ice plains, beneath a thin nitrogen atmosphere. Most of the plains remain solid ice, so finding these isolated lakes is part of the journey.
+
+Beyond Neptune, the Sun's influence reaches even the distant trans-Neptunian objects. Stronger sunlight gradually releases frozen volatiles through sublimation, giving some of these remote worlds tenuous atmospheres and changing landscapes.
 
 The four rocky planets in the On the other hand solar system are now heading towards hell. The Earth, once our home, has become a scorching hot world as its oceans boil and evaporate under the influence of the sun and its atmosphere disappears. As for Mars, which is a little further away, although the last humans still reside here at this moment, the environment on Mars gradually becomes harsh: the oceans begin to approach the boiling point and the temperature soars. It won't be long before it will become hell.All humans residing on Mars will be forced to leave Mars and go to Titan. However, going to Titan is not the best option, because there are only less than 100 million years of worlds left for us there, so leaving the solar system is the best option.
 
@@ -24,7 +29,7 @@ The four rocky planets in the On the other hand solar system are now heading tow
 ## ***Advantages Compared to RealSolorSystem***
 ![Uranus_island](https://github.com/user-attachments/assets/c01a3aa0-a3d2-47c7-8da4-c999a106c4eb)
 
-AfterSolarSystem attempts to recreate the solar system's early red giant phase as closely as possible, and allows users to enable or disable sci-fi scenarios in    "***Settings.cfg***"   These include allowing you to dive into the core of an ice giant like Neptune, hypothesize that the Sun has captured a super-Earth, explore the distant ninth planet, and more.  In addition to these, you can also visit the ruins and huge vegetation on Titan, or move your space center to the satellites of these gas planets, such as Callisto, Titan.    Of course, by default, the game will start from Mars, which is already habitable.
+AfterSolarSystem explores the solar system during the Sun's subgiant phase, and allows users to enable or disable sci-fi scenarios in    "***Settings.cfg***"   These include allowing you to dive into the core of an ice giant like Neptune, hypothesize that the Sun has captured a super-Earth, explore the distant ninth planet, and more.  In addition to these, you can also visit the ruins and huge vegetation on Titan, or move your space center to the satellites of these gas planets, such as Callisto, Titan.    Of course, by default, the game will start from Mars, which is already habitable.
 
 
 ASS ensures the minimum occupation of system resources by allocating resources as reasonably as possible, while showing the most powerful visual effects to the greatest extent possible so as to reach at least the level of RealSolarSystem+RVE，So, how does it optimize your system resource usage?
@@ -102,7 +107,7 @@ But I suggest that your hardware environment needs to meet the following require
 
 A: The often-quoted “10 billion year lifetime” refers only to the Sun’s main-sequence phase, when it steadily fuses hydrogen into helium. After this, the Sun enters new evolutionary stages—subgiant, red giant, and asymptotic giant branch (AGB)—before finally becoming a white dwarf. These later phases together last only a fraction of the Sun’s total lifetime, but they are also the most dramatic and transformative.
 
-In AfterSolarSystem, the setting begins roughly 6.1 billion years in the future, when the Sun has just left the subgiant phase and entered the early red giant phase. This provides a balance between realism and gameplay: the inner planets are already scorched, while icy moons and dwarf planets become more dynamic, but the Sun has not yet reached its extreme AGB stage that would make the game unplayable
+In AfterSolarSystem, the setting begins roughly 6.1 billion years in the future, with the Sun in its subgiant phase. This setting balances the mod's imagined future with gameplay: the inner planets are heating up, while icy moons and dwarf planets develop new atmospheres and changing volatile cycles. Much greater stellar expansion still lies ahead.
 
 
 
@@ -117,7 +122,7 @@ In AfterSolarSystem, the setting begins roughly 6.1 billion years in the future,
  -	Rendering issues – Kopernicus unloads objects beyond ~70–80 AU. With a main-sequence star, this isn’t a problem since the Sun is small and dim from that distance. But if the Sun were 1 AU in size, its disk would still appear huge and bright, yet Kopernicus would remove it from the sky. Meanwhile, Scatterer’s lighting and sunflare effects would remain, creating a very strange visual mismatch.
 - Scientific plausibility vs. fun – A 1 AU red giant would also strip away the ice and atmospheres of most outer moons and dwarf planets, leaving almost everything as bare rock or lava worlds. That might be realistic, but it would also make the game visually monotonous and less engaging.
 
-For these reasons, ASS focuses on an earlier red giant phase, just after the Sun has left the subgiant stage. At this point, Mercury, Venus, and Earth can still show lava on their surfaces, while icy moons such as Europa, Ganymede, and Titan can melt into vast liquid oceans. Even some TNOs would display dramatic new environments. This stage offers both scientific plausibility and creative variety, which I believe makes for a much more enjoyable game.
+For these reasons, ASS focuses on the Sun's subgiant phase. Mercury is heating rapidly, but most of its surface remains solid rock. Europa, Ganymede, and Callisto have developed thin atmospheres above their still-frozen terrain. Titan's former methane lakes have dried up, while some of Triton's nitrogen ice has melted into scattered small lakes among the ice plains. These different responses to an evolving Sun give each destination its own character and offer a varied setting for exploration.
    
 
 ## ***Contact Details***
