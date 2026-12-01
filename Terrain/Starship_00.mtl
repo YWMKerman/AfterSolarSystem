@@ -1,0 +1,14 @@
+# Blender 4.5.2 LTS MTL File: 'None'
+# www.blender.org
+
+newmtl Material.001
+Ka 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd W:/cd065779d4ed3919d50957bc1b48baa3/texture_pbr_v128.png
+map_Ns W:/cd065779d4ed3919d50957bc1b48baa3/texture_pbr_v128_roughness.png
+map_refl W:/cd065779d4ed3919d50957bc1b48baa3/texture_pbr_v128_metallic.png
+map_Bump -bm 1.000000 W:/cd065779d4ed3919d50957bc1b48baa3/texture_pbr_v128_normal.png
