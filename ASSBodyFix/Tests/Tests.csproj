@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Source/ASS_BodyFix.cs" />
+    <Compile Include="../Source/MapCameraFix.cs" />
+    <Compile Include="../Source/KopernicusTemperaturePatch.cs" />
+    <Compile Include="../Source/UnitDisplayPatch.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="UnitRegression.cs" />
+    <Compile Include="CameraRegression.cs" />
+    <Reference Include="0Harmony">
+      <HintPath>$(KspRoot)/GameData/000_Harmony/0Harmony.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
