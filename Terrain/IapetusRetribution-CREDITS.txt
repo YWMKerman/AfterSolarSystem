@@ -1,0 +1,27 @@
+# Model attribution — Iapetus Retribution wreck
+
+## Source model
+
+**Finalizer- Resurgent Star Destroyer Version 2.0** by **DeltaX_F** (Thingiverse, published 6 July 2022).
+
+- Source: https://www.thingiverse.com/thing:5426258
+- License: **Creative Commons Attribution 4.0 International (CC BY 4.0)** — https://creativecommons.org/licenses/by/4.0/
+- Original archive file: `files/ResurgentStarDestroyer.stl`
+- Downloaded through the website’s normal **Download as a guest** flow on 7 December 2026.
+
+The supplied README credits **dbiss16** for the earlier SketchUp model. DeltaX_F describes adding underside hangar/reactor and hull-plating details, thickening the sides, adjusting antennas, and adding engines and bow-hangar supports. The archive does not provide a specific URL for the earlier SketchUp model; this upstream credit is retained as supplied.
+
+The archive’s `README.txt` and `LICENSE.txt` are preserved under `license-evidence/`. `download-provenance.json` records the original ZIP and STL SHA-256 hashes. The archive labels its license “Creative Commons - Attribution”; version 4.0 was displayed on the source page during the browser download.
+
+## AfterSolarSystem adaptation
+
+This is a modified game adaptation of that source model, used as a **Retribution / Resurgent-class tribute wreck** on Iapetus. The printable source model is converted for KSP and scaled to a full ship length of **2,915.84 metres**. The original 65,174-triangle model is retopologized and simplified to 6,200 visible triangles; small holes and fine details are simplified. The adaptation uses one material/texture palette and one visual submesh, retains the full-scale length and a 22-degree bow-down / 8-degree starboard-down pose, includes 1,572 simplified collision triangles, and is converted to native KSP MU. Its tilted, partly buried placement is an AfterSolarSystem scene arrangement, not the source author’s placement.
+
+The source model is titled **Finalizer**, a ship of the same Resurgent class; it is not an asset extracted from *Star Wars Battlefront II* and is not a claim of an exact replica of Retribution’s individual battle damage.
+
+## Scale and fictional design references
+
+- Official First Order Star Destroyer / Resurgent-class description and length: https://www.starwars.com/databank/first-order-star-destroyer
+- Retribution ship identification: https://starwars.fandom.com/wiki/Retribution
+
+Star Wars, the Resurgent-class design, and related fictional names belong to their respective rights holders. These design credits do not imply their endorsement of this adaptation.

@@ -10,10 +10,10 @@ using KSP.UI.Screens;
 using UnityEngine;
 
 [assembly: AssemblyTitle("ASS_BodyFix")]
-[assembly: AssemblyDescription("Celestial-body display, camera clipping, Mars KSC terrain recovery, and island airfield launch compatibility.")]
-[assembly: AssemblyVersion("1.2.0.0")]
-[assembly: AssemblyFileVersion("1.2.0.0")]
-[assembly: KSPAssembly("ASS_BodyFix", 1, 2)]
+[assembly: AssemblyDescription("Celestial-body display, cameras, KSC terrain recovery, launch sites, EVE map clouds, stellar radiation and automatic stellar lighting.")]
+[assembly: AssemblyVersion("1.5.1.0")]
+[assembly: AssemblyFileVersion("1.5.1.0")]
+[assembly: KSPAssembly("ASS_BodyFix", 1, 5)]
 [assembly: TargetFramework(".NETFramework,Version=v4.7.2")]
 
 namespace ASSBodyFix

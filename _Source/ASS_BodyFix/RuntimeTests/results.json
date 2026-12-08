@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "groups": 16,
+  "assertions": 1266621,
+  "maximumRelativeCurveError": 0.0011366427717292961,
+  "maximumRelativeFlareError": 0.0003500820977940678,
+  "maximumAbsoluteCurveError": 0.006892019435491115,
+  "maximumAbsoluteFlareError": 0.0021249379535586144,
+  "maximumKeysPerCurve": 835,
+  "names": [
+    "missing and legacy configuration remain opt out",
+    "strict transactional parsing of duplicate and invalid configuration",
+    "invariant culture and default exposure",
+    "reflection binds only the native LateUpdate prefix",
+    "opt out and unknown stars retain their visual fields",
+    "all physical and non-owned fields are preserved",
+    "stable frames allocate no replacement curves or repeated logs",
+    "color-only native edits reapply cached colors without curve allocation",
+    "discarded stars and their shifters and curves are collectible",
+    "R, Teff, shifter, body and scene changes rebuild cached curves",
+    "late ScaledSpace initialization changes units from 1 to 6000",
+    "flare uses unchanged AU over distance and rebuilds for AU edits",
+    "linear and legacy gamma compensation preserve weighted exposure",
+    "monotone finite nonnegative curves and analytic error across stellar regimes",
+    "invalid runtime axes retain last usable curves and log once",
+    "loader rejects invalid visual config without unpatching thermal owner"
+  ],
+  "source_sha256": {
+    "StellarVisualLighting.cs": "96b7ea6fa2bd15316e750198edd247bdc20fbdbf882200dbd6f0c071ac17d58b",
+    "StellarVisualMath.cs": "5c217610b4333c99ea52da2b8073c7e0465ce4a31d2e76b61988d2eb3cdcb66f"
+  },
+  "limitation": "Production parser/model/binding/cache/curve code runs against host doubles. Independent Hermite evaluator verifies curve mathematics. Real DLL API binding is checked separately; no Unity native rendering or Harmony detour is exercised here."
+}

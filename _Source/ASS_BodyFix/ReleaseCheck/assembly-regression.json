@@ -1,0 +1,333 @@
+{
+  "passed": true,
+  "checks": {
+    "assembly_identity_preserved": true,
+    "version_140": true,
+    "old_version_130": true,
+    "file_version_140": true,
+    "framework_472": true,
+    "anycpu_ilonly": true,
+    "all_existing_methods_unchanged": true,
+    "all_old_addon_attributes_identical": true,
+    "exactly_one_addon_added": true,
+    "visual_loader_startup": true,
+    "all_existing_references_preserved": true,
+    "only_system_framework_reference_added": true,
+    "added_system_framework_supplied_by_game": true,
+    "no_hard_kopernicus_or_mfi_dependency": true,
+    "no_new_runtime_dependencies": true,
+    "added_methods_only_visual_types": true
+  },
+  "oldSha256": "20b77d34384558d6b439060db6b08b962a6145a526f0fd3cfb595e5438d9b2ae",
+  "newSha256": "9f19d8b49f8caf9c7568e0496e345cebd9a431282e2f6a56f4e44e13f7900d98",
+  "oldMethodCount": 144,
+  "newMethodCount": 176,
+  "changedExistingMethods": [],
+  "missingExistingMethods": [],
+  "addedMethods": [
+    "ASSBodyFix.StellarVisualCalibration::.ctor[header=32;generic=0;required=8](Double,Double,Double,Double,Double,Double,Double,Double)-\u003EVoid",
+    "ASSBodyFix.StellarVisualCalibration::DisplayIntensity[header=32;generic=0;required=3](Double,Double,Double)-\u003EDouble",
+    "ASSBodyFix.StellarVisualCalibration::RelativeIlluminance[header=32;generic=0;required=1](Double)-\u003EDouble",
+    "ASSBodyFix.StellarVisualLighting::.cctor[header=0;generic=0;required=0]()-\u003EVoid",
+    "ASSBodyFix.StellarVisualLighting::AddCornerKnots[header=0;generic=0;required=5](System.Collections.Generic.SortedSet\u00601\u003CDouble\u003E,Double,Double,Double,Double)-\u003EVoid",
+    "ASSBodyFix.StellarVisualLighting::BeforeLateUpdate[header=0;generic=0;required=2](Object,System.Reflection.MethodBase)-\u003EVoid",
+    "ASSBodyFix.StellarVisualLighting::Configure[header=0;generic=0;required=1](.ConfigNode[])-\u003EBoolean",
+    "ASSBodyFix.StellarVisualLighting::CreateCurves[header=0;generic=0;required=7](Double,Double,Double,Double,Double,Double,Boolean)-\u003EASSBodyFix.StellarVisualLighting\u002BCurveSet",
+    "ASSBodyFix.StellarVisualLighting::get_ConfiguredStarCount[header=0;generic=0;required=0]()-\u003EInt32",
+    "ASSBodyFix.StellarVisualLighting::Install[header=0;generic=0;required=1](HarmonyLib.Harmony)-\u003EVoid",
+    "ASSBodyFix.StellarVisualLighting::MonotoneCurve[header=0;generic=0;required=3](Double[],Double[],Double)-\u003E.FloatCurve",
+    "ASSBodyFix.StellarVisualLighting::Number[header=0;generic=0;required=4](.ConfigNode,String,Boolean,Double)-\u003EDouble",
+    "ASSBodyFix.StellarVisualLighting::SingleValue[header=0;generic=0;required=3](.ConfigNode,String,Boolean)-\u003EString",
+    "ASSBodyFix.StellarVisualLighting\u002BBinding::.ctor[header=32;generic=0;required=2](System.Type,System.Type)-\u003EVoid",
+    "ASSBodyFix.StellarVisualLighting\u002BBinding::Apply[header=32;generic=0;required=2](Object,ASSBodyFix.StellarVisualLighting\u002BCurveSet)-\u003EVoid",
+    "ASSBodyFix.StellarVisualLighting\u002BBinding::RequiredField[header=0;generic=0;required=3](System.Type,String,System.Type)-\u003ESystem.Reflection.FieldInfo",
+    "ASSBodyFix.StellarVisualLighting\u002BBinding::SafeSync[header=32;generic=0;required=1](Object)-\u003EVoid",
+    "ASSBodyFix.StellarVisualLighting\u002BBinding::SameColor[header=0;generic=0;required=2](UnityEngine.Color,UnityEngine.Color)-\u003EBoolean",
+    "ASSBodyFix.StellarVisualLighting\u002BBinding::Sync[header=32;generic=0;required=1](Object)-\u003EVoid",
+    "ASSBodyFix.StellarVisualLighting\u002BCurveSet::.ctor[header=32;generic=0;required=0]()-\u003EVoid",
+    "ASSBodyFix.StellarVisualLighting\u002BRecord::.ctor[header=32;generic=0;required=0]()-\u003EVoid",
+    "ASSBodyFix.StellarVisualLighting\u002BSettings::.ctor[header=32;generic=0;required=3](Double,Double,Double)-\u003EVoid",
+    "ASSBodyFix.StellarVisualLightingLoader::.ctor[header=32;generic=0;required=0]()-\u003EVoid",
+    "ASSBodyFix.StellarVisualLightingLoader::Awake[header=32;generic=0;required=0]()-\u003EVoid",
+    "ASSBodyFix.StellarVisualMath::.cctor[header=0;generic=0;required=0]()-\u003EVoid",
+    "ASSBodyFix.StellarVisualMath::Finite[header=0;generic=0;required=1](Double)-\u003EBoolean",
+    "ASSBodyFix.StellarVisualMath::Integrate[header=0;generic=0;required=1](Double)-\u003EASSBodyFix.StellarVisualMath\u002BSpectrum",
+    "ASSBodyFix.StellarVisualMath::Lobe[header=0;generic=0;required=5](Double,Double,Double,Double,Double)-\u003EDouble",
+    "ASSBodyFix.StellarVisualMath::PositiveFinite[header=0;generic=0;required=1](Double)-\u003EBoolean",
+    "ASSBodyFix.StellarVisualMath::ToSrgb[header=0;generic=0;required=1](Double)-\u003EDouble",
+    "ASSBodyFix.StellarVisualMath::TryCreate[header=0;generic=0;required=4](Double,Double,Double,ASSBodyFix.StellarVisualCalibration\u0026)-\u003EBoolean",
+    "ASSBodyFix.StellarVisualMath::WeightedLuminance[header=0;generic=0;required=3](Double,Double,Double)-\u003EDouble"
+  ],
+  "addedReferences": [
+    {
+      "Name": "System",
+      "Version": "4.0.0.0"
+    }
+  ],
+  "frameworkPath": "/Users/mac/Library/Application Support/Steam/steamapps/common/Kerbal Space Program/KSP.app/Contents/Resources/Data/Managed/System.dll",
+  "metadata": {
+    "before": {
+      "Path": "/Users/mac/Library/Application Support/Steam/steamapps/common/Kerbal Space Program/GameData/AfterSolarSystem/ASS_BodyFix.dll",
+      "Sha256": "20b77d34384558d6b439060db6b08b962a6145a526f0fd3cfb595e5438d9b2ae",
+      "Name": "ASS_BodyFix",
+      "Version": "1.3.0.0",
+      "MetadataVersion": "v4.0.30319",
+      "Machine": "I386",
+      "CorFlags": "ILOnly",
+      "Addons": [
+        {
+          "Type": "AfterSolarSystem.KSCTerrainRecovery.KSCTerrainRecovery",
+          "Startup": -1,
+          "Once": false,
+          "Blob": "0100FFFFFFFF000000"
+        },
+        {
+          "Type": "ASSBodyFix.Loader",
+          "Startup": 2,
+          "Once": true,
+          "Blob": "010002000000010000"
+        },
+        {
+          "Type": "ASSBodyFix.DesertLaunchSitesLoader",
+          "Startup": -2,
+          "Once": true,
+          "Blob": "0100FEFFFFFF010000"
+        },
+        {
+          "Type": "ASSBodyFix.EVEMapCloudFix",
+          "Startup": 2,
+          "Once": true,
+          "Blob": "010002000000010000"
+        },
+        {
+          "Type": "ASSBodyFix.IslandAirfieldLoader",
+          "Startup": 2,
+          "Once": true,
+          "Blob": "010002000000010000"
+        },
+        {
+          "Type": "ASSBodyFix.MapCameraFix",
+          "Startup": 2,
+          "Once": true,
+          "Blob": "010002000000010000"
+        },
+        {
+          "Type": "ASSBodyFix.StellarRadiationLoader",
+          "Startup": 2,
+          "Once": true,
+          "Blob": "010002000000010000"
+        }
+      ],
+      "References": [
+        {
+          "Name": "mscorlib",
+          "Version": "4.0.0.0"
+        },
+        {
+          "Name": "Assembly-CSharp",
+          "Version": "0.0.0.0"
+        },
+        {
+          "Name": "UnityEngine.CoreModule",
+          "Version": "0.0.0.0"
+        },
+        {
+          "Name": "0Harmony",
+          "Version": "2.2.1.0"
+        },
+        {
+          "Name": "System.Core",
+          "Version": "4.0.0.0"
+        },
+        {
+          "Name": "UnityEngine.UIModule",
+          "Version": "0.0.0.0"
+        },
+        {
+          "Name": "UnityEngine.PhysicsModule",
+          "Version": "0.0.0.0"
+        }
+      ],
+      "Attributes": [
+        {
+          "Type": "System.Runtime.CompilerServices.CompilationRelaxationsAttribute",
+          "Blob": "0100080000000000",
+          "StringValue": null
+        },
+        {
+          "Type": "System.Runtime.CompilerServices.RuntimeCompatibilityAttribute",
+          "Blob": "01000100540216577261704E6F6E457863657074696F6E5468726F777301",
+          "StringValue": null
+        },
+        {
+          "Type": "System.Diagnostics.DebuggableAttribute",
+          "Blob": "0100020000000000",
+          "StringValue": null
+        },
+        {
+          "Type": "System.Reflection.AssemblyTitleAttribute",
+          "Blob": "01000B4153535F426F64794669780000",
+          "StringValue": "ASS_BodyFix"
+        },
+        {
+          "Type": "System.Reflection.AssemblyDescriptionAttribute",
+          "Blob": "01006B43656C65737469616C2D626F647920646973706C61792C2063616D657261732C204B5343207465727261696E207265636F766572792C206C61756E63682073697465732C20455645206D617020636C6F7564732C20616E64207374656C6C617220726164696174696F6E2E0000",
+          "StringValue": null
+        },
+        {
+          "Type": "System.Reflection.AssemblyFileVersionAttribute",
+          "Blob": "010007312E332E302E300000",
+          "StringValue": "1.3.0.0"
+        },
+        {
+          "Type": "KSPAssembly",
+          "Blob": "01000B4153535F426F647946697801000000030000000000",
+          "StringValue": "ASS_BodyFix"
+        },
+        {
+          "Type": "System.Runtime.Versioning.TargetFrameworkAttribute",
+          "Blob": "01001C2E4E45544672616D65776F726B2C56657273696F6E3D76342E372E320000",
+          "StringValue": ".NETFramework,Version=v4.7.2"
+        }
+      ],
+      "Methods": {}
+    },
+    "after": {
+      "Path": "/Users/mac/Documents/Codex/2026-11-27/zh/work/stellar-visual-20261208/stage/GameData/AfterSolarSystem/ASS_BodyFix.dll",
+      "Sha256": "9f19d8b49f8caf9c7568e0496e345cebd9a431282e2f6a56f4e44e13f7900d98",
+      "Name": "ASS_BodyFix",
+      "Version": "1.4.0.0",
+      "MetadataVersion": "v4.0.30319",
+      "Machine": "I386",
+      "CorFlags": "ILOnly",
+      "Addons": [
+        {
+          "Type": "AfterSolarSystem.KSCTerrainRecovery.KSCTerrainRecovery",
+          "Startup": -1,
+          "Once": false,
+          "Blob": "0100FFFFFFFF000000"
+        },
+        {
+          "Type": "ASSBodyFix.Loader",
+          "Startup": 2,
+          "Once": true,
+          "Blob": "010002000000010000"
+        },
+        {
+          "Type": "ASSBodyFix.DesertLaunchSitesLoader",
+          "Startup": -2,
+          "Once": true,
+          "Blob": "0100FEFFFFFF010000"
+        },
+        {
+          "Type": "ASSBodyFix.EVEMapCloudFix",
+          "Startup": 2,
+          "Once": true,
+          "Blob": "010002000000010000"
+        },
+        {
+          "Type": "ASSBodyFix.IslandAirfieldLoader",
+          "Startup": 2,
+          "Once": true,
+          "Blob": "010002000000010000"
+        },
+        {
+          "Type": "ASSBodyFix.MapCameraFix",
+          "Startup": 2,
+          "Once": true,
+          "Blob": "010002000000010000"
+        },
+        {
+          "Type": "ASSBodyFix.StellarRadiationLoader",
+          "Startup": 2,
+          "Once": true,
+          "Blob": "010002000000010000"
+        },
+        {
+          "Type": "ASSBodyFix.StellarVisualLightingLoader",
+          "Startup": 2,
+          "Once": true,
+          "Blob": "010002000000010000"
+        }
+      ],
+      "References": [
+        {
+          "Name": "mscorlib",
+          "Version": "4.0.0.0"
+        },
+        {
+          "Name": "Assembly-CSharp",
+          "Version": "0.0.0.0"
+        },
+        {
+          "Name": "UnityEngine.CoreModule",
+          "Version": "0.0.0.0"
+        },
+        {
+          "Name": "0Harmony",
+          "Version": "2.2.1.0"
+        },
+        {
+          "Name": "System.Core",
+          "Version": "4.0.0.0"
+        },
+        {
+          "Name": "System",
+          "Version": "4.0.0.0"
+        },
+        {
+          "Name": "UnityEngine.UIModule",
+          "Version": "0.0.0.0"
+        },
+        {
+          "Name": "UnityEngine.PhysicsModule",
+          "Version": "0.0.0.0"
+        }
+      ],
+      "Attributes": [
+        {
+          "Type": "System.Runtime.CompilerServices.CompilationRelaxationsAttribute",
+          "Blob": "0100080000000000",
+          "StringValue": null
+        },
+        {
+          "Type": "System.Runtime.CompilerServices.RuntimeCompatibilityAttribute",
+          "Blob": "01000100540216577261704E6F6E457863657074696F6E5468726F777301",
+          "StringValue": null
+        },
+        {
+          "Type": "System.Diagnostics.DebuggableAttribute",
+          "Blob": "0100020000000000",
+          "StringValue": null
+        },
+        {
+          "Type": "System.Reflection.AssemblyTitleAttribute",
+          "Blob": "01000B4153535F426F64794669780000",
+          "StringValue": "ASS_BodyFix"
+        },
+        {
+          "Type": "System.Reflection.AssemblyDescriptionAttribute",
+          "Blob": "0100808643656C65737469616C2D626F647920646973706C61792C2063616D657261732C204B5343207465727261696E207265636F766572792C206C61756E63682073697465732C20455645206D617020636C6F7564732C207374656C6C617220726164696174696F6E20616E64206175746F6D61746963207374656C6C6172206C69676874696E672E0000",
+          "StringValue": null
+        },
+        {
+          "Type": "System.Reflection.AssemblyFileVersionAttribute",
+          "Blob": "010007312E342E302E300000",
+          "StringValue": "1.4.0.0"
+        },
+        {
+          "Type": "KSPAssembly",
+          "Blob": "01000B4153535F426F647946697801000000040000000000",
+          "StringValue": "ASS_BodyFix"
+        },
+        {
+          "Type": "System.Runtime.Versioning.TargetFrameworkAttribute",
+          "Blob": "01001C2E4E45544672616D65776F726B2C56657273696F6E3D76342E372E320000",
+          "StringValue": ".NETFramework,Version=v4.7.2"
+        }
+      ],
+      "Methods": {}
+    }
+  },
+  "comparison": "Metadata-token-independent complete IL comparison including nested declaring types, method/field signatures, generic instantiations, string/numeric literals, relative branch/switch targets, local signatures, exception regions, InitLocals and MaxStack. The added System 4.0.0.0 framework reference is verified against the installed game\u0027s System.dll; it is not a new third-party dependency. No game or Unity native execution is performed."
+}

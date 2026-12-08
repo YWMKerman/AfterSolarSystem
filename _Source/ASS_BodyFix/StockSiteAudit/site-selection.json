@@ -1,0 +1,195 @@
+{
+  "body": "Mars",
+  "radius_m": 3375800.0,
+  "terrain": "Actual installed six 8192-square L16 ASSCubeHeight faces plus max(5, native Simplex noise*128), matching orders 11/99/100. Existing airports/decals are far from these new sites.",
+  "noise": "Native Assembly-CSharp.Simplex evaluated by existing LocalNoise.dll, seed20031024 frequency512 octaves30 persistence0.5.",
+  "units": "Degrees; latitude north-positive, longitude east-positive; meters above current ASS sea level.",
+  "limitations": [
+    "20m grid slopes are sampled estimates, not rigorous maximum slopes of the fractal noise.",
+    "Offline evaluation does not establish Unity model binding or live collision behavior.",
+    "Native stock dressing buildings contain original Kerbin vertical offsets and still require individual foundation placement.",
+    "Glacier Lake exact coordinate is on high polar land, not on a current lake shore."
+  ],
+  "sites": [
+    {
+      "stock_id": "GlacierLake_Launch_Site",
+      "display_name": "冰川湖",
+      "geography": "南极高原（Planum Australe）",
+      "rationale": "用户指定点；极地高原陆地，不移动坐标。原地坡度较大，需局部平台。",
+      "latitude": -84.59932,
+      "longitude": -21.0002,
+      "ground_altitude_m": 4399.321628422234,
+      "footprint_sampling_m": 20,
+      "heading_degrees_suggested": 90,
+      "radius_55m": {
+        "min_height_m": 4390.329345402778,
+        "max_height_m": 4409.704426388824,
+        "height_span_m": 19.37508098604576,
+        "sampled_max_slope_deg": 13.208804121484894,
+        "all_land": true
+      },
+      "radius_300m": {
+        "min_height_m": 4343.925221456788,
+        "max_height_m": 4462.797769597569,
+        "height_span_m": 118.87254814078096,
+        "sampled_max_slope_deg": 17.115436488541395,
+        "all_land": true
+      },
+      "radius_400m": {
+        "min_height_m": 4325.992908236765,
+        "max_height_m": 4487.199322612003,
+        "height_span_m": 161.20641437523773,
+        "sampled_max_slope_deg": 17.28809239130723,
+        "all_land": true
+      },
+      "nearest_sampled_water": {
+        "none_within_m": 200000,
+        "coast_search_spacing_m": 500
+      },
+      "platform_recommendation": {
+        "flatten_radius_m": 400,
+        "blend_out_radius_m": 800,
+        "target_height_m": 4399.32,
+        "reason": "Fixed coordinate lies on a steep slope; flatten footprint and blend edges; re-seat individual dressing buildings."
+      }
+    },
+    {
+      "stock_id": "Cove_Launch_Site",
+      "display_name": "Cove",
+      "geography": "月神高原东缘／克律塞海湾西岸（Lunae Planum / Chryse）",
+      "rationale": "克律塞水域西岸的凹入海岸，位于海湾岸后平坦陆地。",
+      "latitude": 18.173547,
+      "longitude": -54.510851,
+      "ground_altitude_m": 65.0549461112796,
+      "footprint_sampling_m": 20,
+      "heading_degrees_suggested": 90,
+      "radius_55m": {
+        "min_height_m": 65.04738518858721,
+        "max_height_m": 65.06225038167122,
+        "height_span_m": 0.014865193084006023,
+        "sampled_max_slope_deg": 0.017409820941295374,
+        "all_land": true
+      },
+      "radius_300m": {
+        "min_height_m": 64.49749568135394,
+        "max_height_m": 65.30680065898923,
+        "height_span_m": 0.8093049776352927,
+        "sampled_max_slope_deg": 0.3627774805917095,
+        "all_land": true
+      },
+      "radius_400m": {
+        "min_height_m": 63.93589060632894,
+        "max_height_m": 65.49737575645304,
+        "height_span_m": 1.5614851501240992,
+        "sampled_max_slope_deg": 0.4440949291654443,
+        "all_land": true
+      },
+      "nearest_sampled_water": {
+        "distance_m": 2735.415873317986,
+        "latitude": 18.213432384754945,
+        "longitude": -54.53586005362121,
+        "terrain_altitude_m": -0.08636746704360121,
+        "coast_search_spacing_m": 50,
+        "approximation": "Tangent-plane distance; approximate shore distance, not exact coastline intersection."
+      },
+      "platform_recommendation": {
+        "flatten_radius_m": 0,
+        "blend_out_radius_m": 0,
+        "target_height_m": 65.05,
+        "reason": "Terrain is gently sloped; native main pad surface snap and per-building foundation seating should suffice."
+      }
+    },
+    {
+      "stock_id": "MahiMahi_Launch_Site",
+      "display_name": "Mahi Mahi",
+      "geography": "埃律西昂东南外海岛屿（Elysium）",
+      "rationale": "埃律西昂主高地东南方的近赤道岛屿南端；沿用原版设施名，未把它作为官方火星地名。",
+      "latitude": 10.632265,
+      "longitude": 160.240735,
+      "ground_altitude_m": 105.59111957994901,
+      "footprint_sampling_m": 20,
+      "heading_degrees_suggested": 90,
+      "radius_55m": {
+        "min_height_m": 105.43166399499205,
+        "max_height_m": 105.74298546975751,
+        "height_span_m": 0.3113214747654638,
+        "sampled_max_slope_deg": 0.23633433115968067,
+        "all_land": true
+      },
+      "radius_300m": {
+        "min_height_m": 103.79903489694061,
+        "max_height_m": 106.92872522302059,
+        "height_span_m": 3.129690326079981,
+        "sampled_max_slope_deg": 1.571175722049798,
+        "all_land": true
+      },
+      "radius_400m": {
+        "min_height_m": 101.20983051695111,
+        "max_height_m": 107.53613752547426,
+        "height_span_m": 6.326307008523145,
+        "sampled_max_slope_deg": 1.662981507874037,
+        "all_land": true
+      },
+      "nearest_sampled_water": {
+        "distance_m": 2105.35032714273,
+        "latitude": 10.629719124377344,
+        "longitude": 160.20447013168777,
+        "terrain_altitude_m": -1.9618220058064253,
+        "coast_search_spacing_m": 50,
+        "approximation": "Tangent-plane distance; approximate shore distance, not exact coastline intersection."
+      },
+      "platform_recommendation": {
+        "flatten_radius_m": 0,
+        "blend_out_radius_m": 0,
+        "target_height_m": 105.59,
+        "reason": "Terrain is gently sloped; native main pad surface snap and per-building foundation seating should suffice."
+      }
+    },
+    {
+      "stock_id": "Crater_Launch_Site",
+      "display_name": "Crater Lake",
+      "geography": "古瑟夫陨石坑湖南岸（Gusev）",
+      "rationale": "古瑟夫陨石坑内部南岸的低矮陆地，可俯瞰淹水坑底。",
+      "latitude": -15.456112,
+      "longitude": 175.645409,
+      "ground_altitude_m": 63.79221673303982,
+      "footprint_sampling_m": 20,
+      "heading_degrees_suggested": 90,
+      "radius_55m": {
+        "min_height_m": 63.761861603957186,
+        "max_height_m": 63.825508387981245,
+        "height_span_m": 0.06364678402405843,
+        "sampled_max_slope_deg": 0.0516137478311251,
+        "all_land": true
+      },
+      "radius_300m": {
+        "min_height_m": 62.83696676714953,
+        "max_height_m": 64.17062503671968,
+        "height_span_m": 1.3336582695701509,
+        "sampled_max_slope_deg": 0.6318328077237976,
+        "all_land": true
+      },
+      "radius_400m": {
+        "min_height_m": 62.1788014241738,
+        "max_height_m": 64.38389173164524,
+        "height_span_m": 2.205090307471437,
+        "sampled_max_slope_deg": 0.862509152954587,
+        "all_land": true
+      },
+      "nearest_sampled_water": {
+        "distance_m": 2750.0,
+        "latitude": -15.456112,
+        "longitude": 175.69383470833452,
+        "terrain_altitude_m": -2.339062379270052,
+        "coast_search_spacing_m": 50,
+        "approximation": "Tangent-plane distance; approximate shore distance, not exact coastline intersection."
+      },
+      "platform_recommendation": {
+        "flatten_radius_m": 0,
+        "blend_out_radius_m": 0,
+        "target_height_m": 63.79,
+        "reason": "Terrain is gently sloped; native main pad surface snap and per-building foundation seating should suffice."
+      }
+    }
+  ]
+}

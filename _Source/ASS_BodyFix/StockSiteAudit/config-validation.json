@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": {
+    "existing_island_city_and_decal_unchanged": true,
+    "existing_dessert_configuration_unchanged": true,
+    "flatten_uses_supported_fields": true,
+    "flatten_exact_parameters": true,
+    "flatten_correct_location": true,
+    "plugin_gated_and_enabled": true,
+    "four_exact_native_sites": true,
+    "GlacierLake_Launch_Site_coordinates": true,
+    "GlacierLake_Launch_Site_ground_altitude": true,
+    "GlacierLake_Launch_Site_dry_footprint": true,
+    "GlacierLake_Launch_Site_heading_range": true,
+    "Cove_Launch_Site_coordinates": true,
+    "Cove_Launch_Site_ground_altitude": true,
+    "Cove_Launch_Site_dry_footprint": true,
+    "Cove_Launch_Site_heading_range": true,
+    "MahiMahi_Launch_Site_coordinates": true,
+    "MahiMahi_Launch_Site_ground_altitude": true,
+    "MahiMahi_Launch_Site_dry_footprint": true,
+    "MahiMahi_Launch_Site_heading_range": true,
+    "Crater_Launch_Site_coordinates": true,
+    "Crater_Launch_Site_ground_altitude": true,
+    "Crater_Launch_Site_dry_footprint": true,
+    "Crater_Launch_Site_heading_range": true,
+    "glacier_flat_core_encloses_native_scenery": true,
+    "other_three_low_relief": true,
+    "other_three_coastal_land_margin": true
+  },
+  "cfg_sha256": "3774908d6644b9fddfde3c2ce56c7364de02b4c78611b2c3b8275ec669f6b71c",
+  "scope": "Config structure, preserved existing launch sites, installed-parser field audit, source terrain sampling; not an in-game launch test."
+}

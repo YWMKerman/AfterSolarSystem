@@ -16,7 +16,7 @@ dotnet = shutil.which('dotnet') or '/usr/local/share/dotnet/dotnet'
 sdks = subprocess.check_output([dotnet, '--list-sdks'], text=True).strip().splitlines()
 sdk_version, sdk_parent = sdks[-1].split(' [', 1)
 csc = Path(sdk_parent.rstrip(']')) / sdk_version / 'Roslyn/bincore/csc.dll'
-references = [managed / f for f in ['mscorlib.dll', 'System.dll', 'System.Core.dll', 'Assembly-CSharp.dll', 'Assembly-CSharp-firstpass.dll', 'UnityEngine.dll', 'UnityEngine.CoreModule.dll', 'UnityEngine.UI.dll', 'UnityEngine.UIModule.dll']]
+references = [managed / f for f in ['mscorlib.dll', 'System.dll', 'System.Core.dll', 'Assembly-CSharp.dll', 'Assembly-CSharp-firstpass.dll', 'UnityEngine.dll', 'UnityEngine.CoreModule.dll', 'UnityEngine.PhysicsModule.dll', 'UnityEngine.UI.dll', 'UnityEngine.UIModule.dll']]
 references.append(root / 'GameData/000_Harmony/0Harmony.dll')
 for reference in references:
     if not reference.is_file(): raise SystemExit('Missing reference: ' + str(reference))

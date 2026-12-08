@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "groups": [
+    "Strict opt-in, Mars homeworld and disabled guards",
+    "Configuration parsing, culture, ranges and duplicate rejection",
+    "Four native prefab clones, precise Mars binding and source immutability",
+    "Repeated preparation and additional-prefab helper are idempotent",
+    "First dressing orientation follows native main pad without sphere startup",
+    "Precise stock identity and foreign instance ownership",
+    "Missing resources and duplicate definitions fail without partial mutation",
+    "Kopernicus retained stock system fallback is exact and unique",
+    "Activation failure rolls back definitions and ownership",
+    "Pre-read native Kerbin body cache is rebound without mutating the source",
+    "Foundation support bottoms, nested transforms, flare exclusion and native bypass query",
+    "Foundation sampling fails atomically for unavailable terrain",
+    "Unsupported dressing foundations are hidden without disabling rocket pad",
+    "Native heading conversion across longitudes",
+    "Actual native OnPostSetup call chain reproduces null-inline-record failure before repair",
+    "Repeated scene sphere post-setup preserves all real launch sites",
+    "Foreign City2 records retain native failure rather than global suppression",
+    "Orientation finalizer identifies failures and returns the identical exception"
+  ],
+  "assertions": 9526,
+  "scope": "Host contract and numerical tests. Native Unity assets, physics and Harmony detours require an in-game restart/launch check."
+}

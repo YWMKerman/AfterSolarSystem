@@ -1,0 +1,53 @@
+// CPU-only L16 cubemap terrain. Independent of the optional ASS_Mars32K color add-on.
+// Without ASS_CubeHeight.dll this entire patch is skipped and the original height node remains.
+@Kopernicus:AFTER[AfterSolarSystem]:NEEDS[ASS_CubeHeight]
+{
+    @Body[Mars]
+    {
+        // A fixed cacheFile bypasses Kopernicus' automatic config hash.
+        @cacheFile = AfterSolarSystem/ASSKopernicus/Cache/04-0_Mars_CubeHeight_v1.bin
+        %Debug
+        {
+            // Installed Kopernicus reads/writes the mesh cache only when this is true.
+            %exportMesh = true
+            %update = false
+        }
+        @PQS
+        {
+            @Mods
+            {
+                !VertexMitchellNetravaliHeightMap16,* {}
+                ASSCubeHeight
+                {
+                    mapXn = AfterSolarSystem-Textures/PluginData/MarsCube/MarsHeightXn.dds
+                    mapXp = AfterSolarSystem-Textures/PluginData/MarsCube/MarsHeightXp.dds
+                    mapYn = AfterSolarSystem-Textures/PluginData/MarsCube/MarsHeightYn.dds
+                    mapYp = AfterSolarSystem-Textures/PluginData/MarsCube/MarsHeightYp.dds
+                    mapZn = AfterSolarSystem-Textures/PluginData/MarsCube/MarsHeightZn.dds
+                    mapZp = AfterSolarSystem-Textures/PluginData/MarsCube/MarsHeightZp.dds
+                    fallbackMap = AfterSolarSystem/Textures/PluginData/Mars_Height.dds
+                    offset = -6640
+                    deformity = 29442
+                    scaleDeformityByRadius = false
+                    order = 100
+                    enabled = true
+                }
+            }
+        }
+    }
+}
+
+// Parallax's default scaled shader still consumes the original 2D compatibility map.
+// Its endpoint is offset + deformity, not deformity alone. This does not enable
+// six-face Parallax scaled displacement or regenerate the old scaled normal map.
+@ParallaxTerrain:AFTER[ParallaxContinued]:NEEDS[ASS_CubeHeight,ParallaxContinued]
+{
+    @Body[Mars]
+    {
+        @ParallaxScaledProperties
+        {
+            @minTerrainAltitude = -6640
+            @maxTerrainAltitude = 22802
+        }
+    }
+}

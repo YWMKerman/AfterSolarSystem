@@ -67,7 +67,7 @@ ASS balances performance and visual effects so that low-performance computers ca
 
 ## ***Hardware requirements***
 
-I used i9-9900KF + 16GB RAM + GTX1060(6GB) to make and run my mod.  
+I used R9-5950X + 32GB RAM + RTX2080Ti and MacBook Pro A2442（AppleSilicon M1 Pro  32G RAM）to make and run my mod.  
 
 But I suggest that your hardware environment needs to meet the following requirements:
 

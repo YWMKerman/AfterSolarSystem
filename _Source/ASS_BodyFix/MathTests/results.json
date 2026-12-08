@@ -1,0 +1,1120 @@
+{
+  "status": "passed",
+  "assertions": 1009,
+  "maxRelativePhotopicError": 0.0074391575784837904,
+  "maxAbsoluteLinearRgbError": 0.020529246449558648,
+  "currentSun": {
+    "RelativeVisibleLuminosity": 2.0359183680804818,
+    "LinearRed": 1,
+    "LinearGreen": 0.8682530455063252,
+    "LinearBlue": 0.7905402700100709,
+    "SrgbRed": 0.9999999999999999,
+    "SrgbGreen": 0.9396915403104967,
+    "SrgbBlue": 0.9015788888751461,
+    "LinearLuminance": 0.8906515856408509,
+    "SrgbLuminance": 0.9497613854068527,
+    "marsRelativeIlluminance": 0.8739378565007166,
+    "marsDisplayIntensity": 0.9668745703118542
+  },
+  "samples": [
+    {
+      "temperature": 1000,
+      "exactRatio": 1.4573680120242585E-09,
+      "approximateRatio": 1.4682096023155487E-09,
+      "ratioError": 0.0074391575784837904,
+      "rgbError": 0.020529246449558648
+    },
+    {
+      "temperature": 1250,
+      "exactRatio": 1.6781568898322698E-07,
+      "approximateRatio": 1.6867413176784507E-07,
+      "ratioError": 0.005115390520512575,
+      "rgbError": 0.015319855453849979
+    },
+    {
+      "temperature": 1500,
+      "exactRatio": 4.198217349953519E-06,
+      "approximateRatio": 4.2132392329778815E-06,
+      "ratioError": 0.003578157530250037,
+      "rgbError": 0.012725081081483097
+    },
+    {
+      "temperature": 1750,
+      "exactRatio": 4.31090642317756E-05,
+      "approximateRatio": 4.3222184373260386E-05,
+      "ratioError": 0.0026240453951074105,
+      "rgbError": 0.011232584889256408
+    },
+    {
+      "temperature": 2000,
+      "exactRatio": 0.000251538176698119,
+      "approximateRatio": 0.0002520426220715474,
+      "ratioError": 0.0020054425934468156,
+      "rgbError": 0.010275457283701994
+    },
+    {
+      "temperature": 2250,
+      "exactRatio": 0.0010023174299124407,
+      "approximateRatio": 0.001003901766213712,
+      "ratioError": 0.0015806732019114644,
+      "rgbError": 0.009600865120189428
+    },
+    {
+      "temperature": 2500,
+      "exactRatio": 0.003050246559745848,
+      "approximateRatio": 0.0030541294526508895,
+      "ratioError": 0.0012729767344987764,
+      "rgbError": 0.009082473473831565
+    },
+    {
+      "temperature": 2750,
+      "exactRatio": 0.007618102501444357,
+      "approximateRatio": 0.007626023235038835,
+      "ratioError": 0.0010397252587472927,
+      "rgbError": 0.008652346516479337
+    },
+    {
+      "temperature": 3000,
+      "exactRatio": 0.0163898722787975,
+      "approximateRatio": 0.01640390587756593,
+      "ratioError": 0.0008562360053643303,
+      "rgbError": 0.008272303231991962
+    },
+    {
+      "temperature": 3250,
+      "exactRatio": 0.03141974508046228,
+      "approximateRatio": 0.0314419764845971,
+      "ratioError": 0.0007075615692579973,
+      "rgbError": 0.007920434296089907
+    },
+    {
+      "temperature": 3500,
+      "exactRatio": 0.05499069569606196,
+      "approximateRatio": 0.05502282375702755,
+      "ratioError": 0.0005842453993156749,
+      "rgbError": 0.007584178346635384
+    },
+    {
+      "temperature": 3750,
+      "exactRatio": 0.089459859800419,
+      "approximateRatio": 0.08950280530283279,
+      "ratioError": 0.0004800533167568233,
+      "rgbError": 0.007256519046329291
+    },
+    {
+      "temperature": 4000,
+      "exactRatio": 0.1371185872765533,
+      "approximateRatio": 0.13717216174382357,
+      "ratioError": 0.0003907163013736614,
+      "rgbError": 0.0069337855406155224
+    },
+    {
+      "temperature": 4250,
+      "exactRatio": 0.20008248399607992,
+      "approximateRatio": 0.2001451514716587,
+      "ratioError": 0.0003132082045722573,
+      "rgbError": 0.0066143298567319375
+    },
+    {
+      "temperature": 4500,
+      "exactRatio": 0.2802161952979015,
+      "approximateRatio": 0.28028493687661904,
+      "ratioError": 0.0002453162232272099,
+      "rgbError": 0.006297709141674934
+    },
+    {
+      "temperature": 4750,
+      "exactRatio": 0.37909080465092665,
+      "approximateRatio": 0.3791610793684495,
+      "ratioError": 0.00018537700376985988,
+      "rgbError": 0.005984171023943996
+    },
+    {
+      "temperature": 5000,
+      "exactRatio": 0.49796821927854523,
+      "approximateRatio": 0.49803400559219024,
+      "ratioError": 0.00013210946220687525,
+      "rgbError": 0.005674327305635107
+    },
+    {
+      "temperature": 5250,
+      "exactRatio": 0.6378058153957767,
+      "approximateRatio": 0.6378597136794496,
+      "ratioError": 8.450578902197137E-05,
+      "rgbError": 0.005368947819736625
+    },
+    {
+      "temperature": 5500,
+      "exactRatio": 0.7992749386525894,
+      "approximateRatio": 0.7993083151369517,
+      "ratioError": 4.1758452252516065E-05,
+      "rgbError": 0.005068832430761061
+    },
+    {
+      "temperature": 5750,
+      "exactRatio": 0.9827878593283023,
+      "approximateRatio": 0.9827910141400296,
+      "ratioError": 3.210063796998952E-06,
+      "rgbError": 0.0047747344221533705
+    },
+    {
+      "temperature": 6000,
+      "exactRatio": 1.1885289924702873,
+      "approximateRatio": 1.1884913376462107,
+      "ratioError": 3.16818725627499E-05,
+      "rgbError": 0.00448731777291278
+    },
+    {
+      "temperature": 6250,
+      "exactRatio": 1.4164873483165275,
+      "approximateRatio": 1.4163975850872004,
+      "ratioError": 6.33703007892894E-05,
+      "rgbError": 0.004207136647909393
+    },
+    {
+      "temperature": 6500,
+      "exactRatio": 1.6664881586897546,
+      "approximateRatio": 1.6663344464792336,
+      "ratioError": 9.223720535878055E-05,
+      "rgbError": 0.003934629205170848
+    },
+    {
+      "temperature": 6750,
+      "exactRatio": 1.9382223964651821,
+      "approximateRatio": 1.9379925087199175,
+      "ratioError": 0.00011860751670389469,
+      "rgbError": 0.0018868970775469673
+    },
+    {
+      "temperature": 7000,
+      "exactRatio": 2.2312734782701806,
+      "approximateRatio": 2.2309549423452584,
+      "ratioError": 0.00014275969665955568,
+      "rgbError": 0.0017136247962175055
+    },
+    {
+      "temperature": 7250,
+      "exactRatio": 2.5451408452708857,
+      "approximateRatio": 2.54472106519241,
+      "ratioError": 0.0001649339286097229,
+      "rgbError": 0.0015641204511838147
+    },
+    {
+      "temperature": 7500,
+      "exactRatio": 2.8792603883476566,
+      "approximateRatio": 2.8787267504042853,
+      "ratioError": 0.00018533854927849092,
+      "rgbError": 0.0014342154137165775
+    },
+    {
+      "temperature": 7750,
+      "exactRatio": 3.233021855169193,
+      "approximateRatio": 3.2323618170483917,
+      "ratioError": 0.0002041551682511189,
+      "rgbError": 0.001320615843994899
+    },
+    {
+      "temperature": 8000,
+      "exactRatio": 3.605783475564377,
+      "approximateRatio": 3.604984640222953,
+      "ratioError": 0.00022154279280428568,
+      "rgbError": 0.001220691419513198
+    },
+    {
+      "temperature": 8250,
+      "exactRatio": 3.996884090290328,
+      "approximateRatio": 3.9959342660077355,
+      "ratioError": 0.00023764118776925525,
+      "rgbError": 0.0011323212585789832
+    },
+    {
+      "temperature": 8500,
+      "exactRatio": 4.405653083556372,
+      "approximateRatio": 4.404540331724426,
+      "ratioError": 0.00025257363910458075,
+      "rgbError": 0.0010537800122919494
+    },
+    {
+      "temperature": 8750,
+      "exactRatio": 4.831418413715005,
+      "approximateRatio": 4.8301310859178574,
+      "ratioError": 0.0002664492467663315,
+      "rgbError": 0.0009836525919386663
+    },
+    {
+      "temperature": 9000,
+      "exactRatio": 5.273513018022317,
+      "approximateRatio": 5.272039783892467,
+      "ratioError": 0.00027936484176971366,
+      "rgbError": 0.0009207695928695747
+    },
+    {
+      "temperature": 9250,
+      "exactRatio": 5.731279842232269,
+      "approximateRatio": 5.729609709459584,
+      "ratioError": 0.0002914066000367921,
+      "rgbError": 0.0008641578678285633
+    },
+    {
+      "temperature": 9500,
+      "exactRatio": 6.204075717956072,
+      "approximateRatio": 6.202198045696716,
+      "ratioError": 0.0003026514092859811,
+      "rgbError": 0.0008130023205206172
+    },
+    {
+      "temperature": 9750,
+      "exactRatio": 6.691274282695202,
+      "approximateRatio": 6.689178789489626,
+      "ratioError": 0.00031316803303005347,
+      "rgbError": 0.0007666161003834215
+    },
+    {
+      "temperature": 10000,
+      "exactRatio": 7.192268110752624,
+      "approximateRatio": 7.189944877925247,
+      "ratioError": 0.00032301810661150565,
+      "rgbError": 0.0007244171518687725
+    },
+    {
+      "temperature": 10250,
+      "exactRatio": 7.706470198673267,
+      "approximateRatio": 7.703909670056416,
+      "ratioError": 0.0003322569932588948,
+      "rgbError": 0.0006859096158828848
+    },
+    {
+      "temperature": 10500,
+      "exactRatio": 8.233314926843535,
+      "approximateRatio": 8.230507905549128,
+      "ratioError": 0.0003409345226496052,
+      "rgbError": 0.0006506689692057366
+    },
+    {
+      "temperature": 10750,
+      "exactRatio": 8.772258599486992,
+      "approximateRatio": 8.769196242340296,
+      "ratioError": 0.000349095630499896,
+      "rgbError": 0.0006183300672585323
+    },
+    {
+      "temperature": 11000,
+      "exactRatio": 9.322779648449812,
+      "approximateRatio": 9.319453458604578,
+      "ratioError": 0.000356780914132937,
+      "rgbError": 0.0005885774598943794
+    },
+    {
+      "temperature": 11250,
+      "exactRatio": 9.884378571698313,
+      "approximateRatio": 9.880780389867812,
+      "ratioError": 0.0003640271165659126,
+      "rgbError": 0.0005611374994326512
+    },
+    {
+      "temperature": 11500,
+      "exactRatio": 10.456577665124076,
+      "approximateRatio": 10.45269965978947,
+      "ratioError": 0.0003708675494794589,
+      "rgbError": 0.000535771871871149
+    },
+    {
+      "temperature": 11750,
+      "exactRatio": 11.038920595825218,
+      "approximateRatio": 11.03475525272003,
+      "ratioError": 0.0003773324637159625,
+      "rgbError": 0.0005122722653834177
+    },
+    {
+      "temperature": 12000,
+      "exactRatio": 11.630971856265845,
+      "approximateRatio": 11.626511967381546,
+      "ratioError": 0.00038344937460199624,
+      "rgbError": 0.000490455953358282
+    },
+    {
+      "temperature": 12250,
+      "exactRatio": 12.232316131379621,
+      "approximateRatio": 12.22755478369161,
+      "ratioError": 0.0003892433482646229,
+      "rgbError": 0.0004991574823048905
+    },
+    {
+      "temperature": 12500,
+      "exactRatio": 12.842557604573235,
+      "approximateRatio": 12.837488168648433,
+      "ratioError": 0.00039473725412741967,
+      "rgbError": 0.0005268704464755913
+    },
+    {
+      "temperature": 12750,
+      "exactRatio": 13.461319223513573,
+      "approximateRatio": 13.455935342128221,
+      "ratioError": 0.00039995198805986565,
+      "rgbError": 0.0005526583757468062
+    },
+    {
+      "temperature": 13000,
+      "exactRatio": 14.088241942390725,
+      "approximateRatio": 14.082537519260075,
+      "ratioError": 0.0004049066699717274,
+      "rgbError": 0.0005766964720941292
+    },
+    {
+      "temperature": 13250,
+      "exactRatio": 14.722983953891537,
+      "approximateRatio": 14.716953142591162,
+      "ratioError": 0.00040961881906975695,
+      "rgbError": 0.0005991405750820911
+    },
+    {
+      "temperature": 13500,
+      "exactRatio": 15.36521992128141,
+      "approximateRatio": 15.35885711442053,
+      "ratioError": 0.00041410450963130785,
+      "rgbError": 0.0006201296549633861
+    },
+    {
+      "temperature": 13750,
+      "exactRatio": 16.014640218666738,
+      "approximateRatio": 16.00794003735961,
+      "ratioError": 0.00041837850964132617,
+      "rgbError": 0.0006397879414808405
+    },
+    {
+      "temperature": 14000,
+      "exactRatio": 16.670950185615396,
+      "approximateRatio": 16.663907469283238,
+      "ratioError": 0.0004224544044426626,
+      "rgbError": 0.0006582267477603376
+    },
+    {
+      "temperature": 14250,
+      "exactRatio": 17.33386940077001,
+      "approximateRatio": 17.32647919729672,
+      "ratioError": 0.0004263447071408688,
+      "rgbError": 0.0006755460378269351
+    },
+    {
+      "temperature": 14500,
+      "exactRatio": 18.00313097784133,
+      "approximateRatio": 17.995388534097543,
+      "ratioError": 0.00043006095735886873,
+      "rgbError": 0.0006918357780509865
+    },
+    {
+      "temperature": 14750,
+      "exactRatio": 18.678480886363356,
+      "approximateRatio": 18.670381639106264,
+      "ratioError": 0.000433613809729394,
+      "rgbError": 0.0007071771056346154
+    },
+    {
+      "temperature": 15000,
+      "exactRatio": 19.359677298784195,
+      "approximateRatio": 19.351216865936347,
+      "ratioError": 0.000437013113249507,
+      "rgbError": 0.0007216433418354984
+    },
+    {
+      "temperature": 15250,
+      "exactRatio": 20.046489964825305,
+      "approximateRatio": 20.037664137129997,
+      "ratioError": 0.0004402679826140954,
+      "rgbError": 0.0007353008728266386
+    },
+    {
+      "temperature": 15500,
+      "exactRatio": 20.738699613532116,
+      "approximateRatio": 20.72950434658129,
+      "ratioError": 0.00044338686234823843,
+      "rgbError": 0.0007482099176904788
+    },
+    {
+      "temperature": 15750,
+      "exactRatio": 21.436097383041833,
+      "approximateRatio": 21.426528789667874,
+      "ratioError": 0.00044637758464038946,
+      "rgbError": 0.0007604251994641209
+    },
+    {
+      "temperature": 16000,
+      "exactRatio": 22.138484277783594,
+      "approximateRatio": 22.128538620806978,
+      "ratioError": 0.0004492474214504716,
+      "rgbError": 0.0007719965330870715
+    },
+    {
+      "temperature": 16250,
+      "exactRatio": 22.84567065259226,
+      "approximateRatio": 22.83534433791289,
+      "ratioError": 0.0004520031316392892,
+      "rgbError": 0.0007829693416537831
+    },
+    {
+      "temperature": 16500,
+      "exactRatio": 23.557475723038543,
+      "approximateRatio": 23.54676529306,
+      "ratioError": 0.00045465100354813437,
+      "rgbError": 0.0007933851107518874
+    },
+    {
+      "temperature": 16750,
+      "exactRatio": 24.273727101150175,
+      "approximateRatio": 24.26262922852364,
+      "ratioError": 0.00045719689359158266,
+      "rgbError": 0.0008032817892268951
+    },
+    {
+      "temperature": 17000,
+      "exactRatio": 24.994260355607498,
+      "approximateRatio": 24.982771837283355,
+      "ratioError": 0.00045964626120909013,
+      "rgbError": 0.0008126941433457824
+    },
+    {
+      "temperature": 17250,
+      "exactRatio": 25.718918595438403,
+      "approximateRatio": 25.707036347011147,
+      "ratioError": 0.0004620042006495684,
+      "rgbError": 0.000821654070583544
+    },
+    {
+      "temperature": 17500,
+      "exactRatio": 26.447552076199525,
+      "approximateRatio": 26.435273126534636,
+      "ratioError": 0.000464275469786779,
+      "rgbError": 0.0008301908779986267
+    },
+    {
+      "temperature": 17750,
+      "exactRatio": 27.180017827619114,
+      "approximateRatio": 27.16733931374729,
+      "ratioError": 0.000466464516404419,
+      "rgbError": 0.0008383315297555427
+    },
+    {
+      "temperature": 18000,
+      "exactRatio": 27.916179301670287,
+      "approximateRatio": 27.903098463937432,
+      "ratioError": 0.0004685755020950033,
+      "rgbError": 0.0008461008676949322
+    },
+    {
+      "temperature": 18250,
+      "exactRatio": 28.65590604006034,
+      "approximateRatio": 28.642420217520595,
+      "ratioError": 0.00047061232406653275,
+      "rgbError": 0.0008535218080583107
+    },
+    {
+      "temperature": 18500,
+      "exactRatio": 29.39907336013736,
+      "approximateRatio": 29.38517998617675,
+      "ratioError": 0.00047257863506156017,
+      "rgbError": 0.0008606155174630259
+    },
+    {
+      "temperature": 18750,
+      "exactRatio": 30.145562058243318,
+      "approximateRatio": 30.13125865642333,
+      "ratioError": 0.000474477861529099,
+      "rgbError": 0.0008674015704101534
+    },
+    {
+      "temperature": 19000,
+      "exactRatio": 30.89525812957589,
+      "approximateRatio": 30.880542309684436,
+      "ratioError": 0.00047631322029206835,
+      "rgbError": 0.0008738980905962923
+    },
+    {
+      "temperature": 19250,
+      "exactRatio": 31.648052503652362,
+      "approximateRatio": 31.6329219579529,
+      "ratioError": 0.0004780877337623446,
+      "rgbError": 0.0008801218778093922
+    },
+    {
+      "temperature": 19500,
+      "exactRatio": 32.40384079451042,
+      "approximateRatio": 32.38829329417744,
+      "ratioError": 0.00047980424393456733,
+      "rgbError": 0.0008860885222452541
+    },
+    {
+      "temperature": 19750,
+      "exactRatio": 33.162523064815446,
+      "approximateRatio": 33.146556456547884,
+      "ratioError": 0.0004814654251835693,
+      "rgbError": 0.0008918125073296701
+    },
+    {
+      "temperature": 20000,
+      "exactRatio": 33.92400360308482,
+      "approximateRatio": 33.90761580588719,
+      "ratioError": 0.000483073796046285,
+      "rgbError": 0.0008973073026738998
+    },
+    {
+      "temperature": 20250,
+      "exactRatio": 34.688190713278836,
+      "approximateRatio": 34.671379715400995,
+      "ratioError": 0.000484631730054641,
+      "rgbError": 0.0009025854480150808
+    },
+    {
+      "temperature": 20500,
+      "exactRatio": 35.45499651604367,
+      "approximateRatio": 35.43776037207206,
+      "ratioError": 0.0004861414656692764,
+      "rgbError": 0.0009076586291777988
+    },
+    {
+      "temperature": 20750,
+      "exactRatio": 36.22433676093459,
+      "approximateRatio": 36.206673589025286,
+      "ratioError": 0.0004876051154745209,
+      "rgbError": 0.0009125377469366702
+    },
+    {
+      "temperature": 21000,
+      "exactRatio": 36.9961306489783,
+      "approximateRatio": 36.97803862822506,
+      "ratioError": 0.0004890246746315219,
+      "rgbError": 0.0009172329794950307
+    },
+    {
+      "temperature": 21250,
+      "exactRatio": 37.77030066497306,
+      "approximateRatio": 37.751778032903665,
+      "ratioError": 0.0004904020286650157,
+      "rgbError": 0.0009217538392682911
+    },
+    {
+      "temperature": 21500,
+      "exactRatio": 38.54677241895813,
+      "approximateRatio": 38.52781746915127,
+      "ratioError": 0.0004917389606796663,
+      "rgbError": 0.0009261092244944313
+    },
+    {
+      "temperature": 21750,
+      "exactRatio": 39.325474496315856,
+      "approximateRatio": 39.30608557613242,
+      "ratioError": 0.0004930371580196269,
+      "rgbError": 0.0009303074663209454
+    },
+    {
+      "temperature": 22000,
+      "exactRatio": 40.1063383160019,
+      "approximateRatio": 40.086513824424706,
+      "ratioError": 0.0004942982184261702,
+      "rgbError": 0.0009343563716843195
+    },
+    {
+      "temperature": 22250,
+      "exactRatio": 40.889297996427594,
+      "approximateRatio": 40.86903638200424,
+      "ratioError": 0.0004955236557283582,
+      "rgbError": 0.0009382632624615472
+    },
+    {
+      "temperature": 22500,
+      "exactRatio": 41.67429022854911,
+      "approximateRatio": 41.65358998743131,
+      "ratioError": 0.0004967149051435804,
+      "rgbError": 0.0009420350113116815
+    },
+    {
+      "temperature": 22750,
+      "exactRatio": 42.46125415574109,
+      "approximateRatio": 42.44011382981643,
+      "ratioError": 0.0004978733281667536,
+      "rgbError": 0.000945678074414591
+    },
+    {
+      "temperature": 23000,
+      "exactRatio": 43.25013126006111,
+      "approximateRatio": 43.22854943517183,
+      "ratioError": 0.0004990002171210151,
+      "rgbError": 0.000949198521476291
+    },
+    {
+      "temperature": 23250,
+      "exactRatio": 44.04086525453216,
+      "approximateRatio": 44.01884055877688,
+      "ratioError": 0.00050009679937002,
+      "rgbError": 0.0009526020632633636
+    },
+    {
+      "temperature": 23500,
+      "exactRatio": 44.83340198109603,
+      "approximateRatio": 44.81093308320945,
+      "ratioError": 0.0005011642412515727,
+      "rgbError": 0.0009558940768533697
+    },
+    {
+      "temperature": 23750,
+      "exactRatio": 45.62768931390875,
+      "approximateRatio": 45.6047749217154,
+      "ratioError": 0.0005022036517279282,
+      "rgbError": 0.0009590796288859726
+    },
+    {
+      "temperature": 24000,
+      "exactRatio": 46.423677067669985,
+      "approximateRatio": 46.4003159266091,
+      "ratioError": 0.0005032160857665335,
+      "rgbError": 0.000962163496852575
+    },
+    {
+      "temperature": 24250,
+      "exactRatio": 47.2213169106988,
+      "approximateRatio": 47.19750780241509,
+      "ratioError": 0.0005042025475219258,
+      "rgbError": 0.00096515018880583
+    },
+    {
+      "temperature": 24500,
+      "exactRatio": 48.0205622824827,
+      "approximateRatio": 47.99630402348058,
+      "ratioError": 0.0005051639932789342,
+      "rgbError": 0.0009680439614715985
+    },
+    {
+      "temperature": 24750,
+      "exactRatio": 48.82136831544584,
+      "approximateRatio": 48.79665975580377,
+      "ratioError": 0.0005061013342030352,
+      "rgbError": 0.0009708488369564172
+    },
+    {
+      "temperature": 25000,
+      "exactRatio": 49.62369176069723,
+      "approximateRatio": 49.59853178283958,
+      "ratioError": 0.0005070154388951975,
+      "rgbError": 0.0009735686181612246
+    },
+    {
+      "temperature": 25250,
+      "exactRatio": 50.42749091753276,
+      "approximateRatio": 50.401878435054996,
+      "ratioError": 0.0005079071358050635,
+      "rgbError": 0.0009762069030549436
+    },
+    {
+      "temperature": 25500,
+      "exactRatio": 51.23272556648205,
+      "approximateRatio": 51.20665952302737,
+      "ratioError": 0.0005087772154706016,
+      "rgbError": 0.0009787670978790297
+    },
+    {
+      "temperature": 25750,
+      "exactRatio": 52.03935690569888,
+      "approximateRatio": 52.01283627388374,
+      "ratioError": 0.0005096264326094335,
+      "rgbError": 0.0009812524293266733
+    },
+    {
+      "temperature": 26000,
+      "exactRatio": 52.84734749050977,
+      "approximateRatio": 52.82037127089679,
+      "ratioError": 0.0005104555080616135,
+      "rgbError": 0.0009836659558515315
+    },
+    {
+      "temperature": 26250,
+      "exactRatio": 53.65666117594857,
+      "approximateRatio": 53.62922839606143,
+      "ratioError": 0.0005112651306644622,
+      "rgbError": 0.000986010578180485
+    },
+    {
+      "temperature": 26500,
+      "exactRatio": 54.467263062105964,
+      "approximateRatio": 54.43937277548784,
+      "ratioError": 0.0005120559589403273,
+      "rgbError": 0.0009882890490178209
+    },
+    {
+      "temperature": 26750,
+      "exactRatio": 55.27911944214532,
+      "approximateRatio": 55.25077072745644,
+      "ratioError": 0.0005128286227235046,
+      "rgbError": 0.0009905039821141992
+    },
+    {
+      "temperature": 27000,
+      "exactRatio": 56.092197752835084,
+      "approximateRatio": 56.06338971298851,
+      "ratioError": 0.0005135837246654784,
+      "rgbError": 0.0009926578606123115
+    },
+    {
+      "temperature": 27250,
+      "exactRatio": 56.90646652746345,
+      "approximateRatio": 56.87719828879654,
+      "ratioError": 0.0005143218416624462,
+      "rgbError": 0.0009947530448913833
+    },
+    {
+      "temperature": 27500,
+      "exactRatio": 57.72189535100496,
+      "approximateRatio": 57.69216606248536,
+      "ratioError": 0.0005150435261838116,
+      "rgbError": 0.000996791779869055
+    },
+    {
+      "temperature": 27750,
+      "exactRatio": 58.538454817418085,
+      "approximateRatio": 58.50826364988216,
+      "ratioError": 0.0005157493075294006,
+      "rgbError": 0.000998776201689311
+    },
+    {
+      "temperature": 28000,
+      "exactRatio": 59.35611648896022,
+      "approximateRatio": 59.32546263438317,
+      "ratioError": 0.0005164396929968618,
+      "rgbError": 0.001000708344111867
+    },
+    {
+      "temperature": 28250,
+      "exactRatio": 60.174852857413164,
+      "approximateRatio": 60.14373552820765,
+      "ratioError": 0.0005171151690099851,
+      "rgbError": 0.0010025901443650453
+    },
+    {
+      "temperature": 28500,
+      "exactRatio": 60.9946373071155,
+      "approximateRatio": 60.963055735459996,
+      "ratioError": 0.0005177762021353338,
+      "rgbError": 0.0010044234486444314
+    },
+    {
+      "temperature": 28750,
+      "exactRatio": 61.8154440797109,
+      "approximateRatio": 61.78339751690332,
+      "ratioError": 0.0005184232400927691,
+      "rgbError": 0.0010062100172471555
+    },
+    {
+      "temperature": 29000,
+      "exactRatio": 62.6372482405178,
+      "approximateRatio": 62.60473595635625,
+      "ratioError": 0.000519056712656063,
+      "rgbError": 0.0010079515293656138
+    },
+    {
+      "temperature": 29250,
+      "exactRatio": 63.4600256464402,
+      "approximateRatio": 63.427046928627405,
+      "ratioError": 0.0005196770325390787,
+      "rgbError": 0.0010096495875890343
+    },
+    {
+      "temperature": 29500,
+      "exactRatio": 64.28375291533712,
+      "approximateRatio": 64.25030706890794,
+      "ratioError": 0.0005202845962217761,
+      "rgbError": 0.0010113057220786925
+    },
+    {
+      "temperature": 29750,
+      "exactRatio": 65.10840739677633,
+      "approximateRatio": 65.07449374354856,
+      "ratioError": 0.0005208797847119362,
+      "rgbError": 0.0010129213945133109
+    },
+    {
+      "temperature": 30000,
+      "exactRatio": 65.93396714410238,
+      "approximateRatio": 65.89958502214799,
+      "ratioError": 0.0005214629642904534,
+      "rgbError": 0.0010144980017761096
+    },
+    {
+      "temperature": 30250,
+      "exactRatio": 66.76041088775091,
+      "approximateRatio": 66.72555965088736,
+      "ratioError": 0.0005220344872074456,
+      "rgbError": 0.001016036879394111
+    },
+    {
+      "temperature": 30500,
+      "exactRatio": 67.58771800974594,
+      "approximateRatio": 67.55239702704826,
+      "ratioError": 0.0005225946923166358,
+      "rgbError": 0.0010175393047943126
+    },
+    {
+      "temperature": 30750,
+      "exactRatio": 68.41586851932306,
+      "approximateRatio": 68.3800771746524,
+      "ratioError": 0.0005231439057233889,
+      "rgbError": 0.0010190065003500282
+    },
+    {
+      "temperature": 31000,
+      "exactRatio": 69.2448430296176,
+      "approximateRatio": 69.20858072117007,
+      "ratioError": 0.0005236824413339392,
+      "rgbError": 0.0010204396361972456
+    },
+    {
+      "temperature": 31250,
+      "exactRatio": 70.0746227353707,
+      "approximateRatio": 70.03788887524004,
+      "ratioError": 0.0005242106014523573,
+      "rgbError": 0.0010218398329719935
+    },
+    {
+      "temperature": 31500,
+      "exactRatio": 70.90518939159648,
+      "approximateRatio": 70.86798340535624,
+      "ratioError": 0.0005247286772588344,
+      "rgbError": 0.0010232081643058444
+    },
+    {
+      "temperature": 31750,
+      "exactRatio": 71.73652529317023,
+      "approximateRatio": 71.69884661946813,
+      "ratioError": 0.0005252369493521369,
+      "rgbError": 0.0010245456591899682
+    },
+    {
+      "temperature": 32000,
+      "exactRatio": 72.56861325528384,
+      "approximateRatio": 72.53046134545434,
+      "ratioError": 0.0005257356881726016,
+      "rgbError": 0.001025853304237212
+    },
+    {
+      "temperature": 32250,
+      "exactRatio": 73.40143659473654,
+      "approximateRatio": 73.36281091242424,
+      "ratioError": 0.0005262251544960739,
+      "rgbError": 0.001027132045767598
+    },
+    {
+      "temperature": 32500,
+      "exactRatio": 74.2349791120105,
+      "approximateRatio": 74.19587913280962,
+      "ratioError": 0.0005267055998209313,
+      "rgbError": 0.0010283827918090016
+    },
+    {
+      "temperature": 32750,
+      "exactRatio": 75.06922507410093,
+      "approximateRatio": 75.02965028520678,
+      "ratioError": 0.0005271772667837515,
+      "rgbError": 0.0010296064139481143
+    },
+    {
+      "temperature": 33000,
+      "exactRatio": 75.90415919806121,
+      "approximateRatio": 75.86410909793427,
+      "ratioError": 0.0005276403895394521,
+      "rgbError": 0.0010308037490838196
+    },
+    {
+      "temperature": 33250,
+      "exactRatio": 76.73976663523015,
+      "approximateRatio": 76.69924073327142,
+      "ratioError": 0.0005280951941301071,
+      "rgbError": 0.001031975601140711
+    },
+    {
+      "temperature": 33500,
+      "exactRatio": 77.57603295610768,
+      "approximateRatio": 77.5350307723469,
+      "ratioError": 0.0005285418988101309,
+      "rgbError": 0.001033122742582826
+    },
+    {
+      "temperature": 33750,
+      "exactRatio": 78.41294413585098,
+      "approximateRatio": 78.37146520064422,
+      "ratioError": 0.0005289807143944447,
+      "rgbError": 0.001034245915938703
+    },
+    {
+      "temperature": 34000,
+      "exactRatio": 79.25048654036013,
+      "approximateRatio": 79.2085303940987,
+      "ratioError": 0.0005294118445576812,
+      "rgbError": 0.0010353458351815559
+    },
+    {
+      "temperature": 34250,
+      "exactRatio": 80.08864691292581,
+      "approximateRatio": 80.04621310575607,
+      "ratioError": 0.00052983548611929,
+      "rgbError": 0.0010364231870449436
+    },
+    {
+      "temperature": 34500,
+      "exactRatio": 80.92741236141512,
+      "approximateRatio": 80.88450045296628,
+      "ratioError": 0.0005302518293455183,
+      "rgbError": 0.0010374786323178453
+    },
+    {
+      "temperature": 34750,
+      "exactRatio": 81.76677034596871,
+      "approximateRatio": 81.7233799050904,
+      "ratioError": 0.0005306610582113125,
+      "rgbError": 0.001038512807003289
+    },
+    {
+      "temperature": 35000,
+      "exactRatio": 82.60670866718607,
+      "approximateRatio": 82.56283927169548,
+      "ratioError": 0.0005310633506454554,
+      "rgbError": 0.0010395263234370122
+    },
+    {
+      "temperature": 35250,
+      "exactRatio": 83.4472154547785,
+      "approximateRatio": 83.402866691216,
+      "ratioError": 0.0005314588787750374,
+      "rgbError": 0.0010405197713613257
+    },
+    {
+      "temperature": 35500,
+      "exactRatio": 84.2882791566663,
+      "approximateRatio": 84.24345062005817,
+      "ratioError": 0.0005318478091694834,
+      "rgbError": 0.0010414937189396345
+    },
+    {
+      "temperature": 35750,
+      "exactRatio": 85.12988852850273,
+      "approximateRatio": 85.08457982213316,
+      "ratioError": 0.0005322303030432796,
+      "rgbError": 0.0010424487136788119
+    },
+    {
+      "temperature": 36000,
+      "exactRatio": 85.9720326236028,
+      "approximateRatio": 85.92624335879266,
+      "ratioError": 0.0005326065164774629,
+      "rgbError": 0.0010433852834135227
+    },
+    {
+      "temperature": 36250,
+      "exactRatio": 86.81470078326247,
+      "approximateRatio": 86.76843057915512,
+      "ratioError": 0.0005329766006204606,
+      "rgbError": 0.0010443039370542917
+    },
+    {
+      "temperature": 36500,
+      "exactRatio": 87.65788262744657,
+      "approximateRatio": 87.61113111080218,
+      "ratioError": 0.000533340701863505,
+      "rgbError": 0.0010452051655051586
+    },
+    {
+      "temperature": 36750,
+      "exactRatio": 88.50156804583418,
+      "approximateRatio": 88.45433485082846,
+      "ratioError": 0.0005336989620483568,
+      "rgbError": 0.0010460894423779399
+    },
+    {
+      "temperature": 37000,
+      "exactRatio": 89.34574718920231,
+      "approximateRatio": 89.29803195723285,
+      "ratioError": 0.000534051518629286,
+      "rgbError": 0.0010469572247705505
+    },
+    {
+      "temperature": 37250,
+      "exactRatio": 90.19041046113307,
+      "approximateRatio": 90.14221284063372,
+      "ratioError": 0.0005343985048179567,
+      "rgbError": 0.0010478089539079916
+    },
+    {
+      "temperature": 37500,
+      "exactRatio": 91.03554851003459,
+      "approximateRatio": 90.98686815629185,
+      "ratioError": 0.0005347400497880406,
+      "rgbError": 0.0010486450558675475
+    },
+    {
+      "temperature": 37750,
+      "exactRatio": 91.88115222145572,
+      "approximateRatio": 91.83198879643473,
+      "ratioError": 0.000535076278783464,
+      "rgbError": 0.0010494659421821373
+    },
+    {
+      "temperature": 38000,
+      "exactRatio": 92.7272127106883,
+      "approximateRatio": 92.67756588286181,
+      "ratioError": 0.0005354073132920467,
+      "rgbError": 0.0010502720104442753
+    },
+    {
+      "temperature": 38250,
+      "exactRatio": 93.57372131564028,
+      "approximateRatio": 93.52359075982417,
+      "ratioError": 0.0005357332711714013,
+      "rgbError": 0.0010510636448858302
+    },
+    {
+      "temperature": 38500,
+      "exactRatio": 94.42066958997049,
+      "approximateRatio": 94.37005498716464,
+      "ratioError": 0.0005360542667791623,
+      "rgbError": 0.0010518412169009395
+    },
+    {
+      "temperature": 38750,
+      "exactRatio": 95.26804929647322,
+      "approximateRatio": 95.2169503337057,
+      "ratioError": 0.0005363704111176482,
+      "rgbError": 0.0010526050856040636
+    },
+    {
+      "temperature": 39000,
+      "exactRatio": 96.11585240070264,
+      "approximateRatio": 96.06426877088104,
+      "ratioError": 0.0005366818119298955,
+      "rgbError": 0.0010533555982934484
+    },
+    {
+      "temperature": 39250,
+      "exactRatio": 96.96407106482664,
+      "approximateRatio": 96.91200246659211,
+      "ratioError": 0.0005369885738369939,
+      "rgbError": 0.0010540930909179735
+    },
+    {
+      "temperature": 39500,
+      "exactRatio": 97.81269764170123,
+      "approximateRatio": 97.76014377928765,
+      "ratioError": 0.0005372907984411146,
+      "rgbError": 0.001054817888559989
+    },
+    {
+      "temperature": 39750,
+      "exactRatio": 98.66172466915515,
+      "approximateRatio": 98.60868525225261,
+      "ratioError": 0.0005375885844322026,
+      "rgbError": 0.001055530305826835
+    },
+    {
+      "temperature": 40000,
+      "exactRatio": 99.51114486447838,
+      "approximateRatio": 99.45761960810067,
+      "ratioError": 0.00053788202769256,
+      "rgbError": 0.001056230647289269
+    }
+  ]
+}
