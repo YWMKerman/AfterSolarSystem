@@ -23,6 +23,9 @@ namespace AfterSolarSystem.KSCTerrainRecovery
             if (scene != GameScenes.SPACECENTER && scene != GameScenes.FLIGHT)
             { Destroy(this); return; }
 
+            if (!ASSBodyFix.TerrainLoading.Enabled("KSCTerrainRecovery", true))
+            { Destroy(this); return; }
+
             string previous = lastGameplaySave;
             save = HighLogic.SaveFolder;
             if (!string.IsNullOrEmpty(save)) lastGameplaySave = save;

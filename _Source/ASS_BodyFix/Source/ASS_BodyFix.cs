@@ -2,19 +2,11 @@ using System;
 using System.Collections.Generic;
 using System.Reflection;
 using System.Reflection.Emit;
-using System.Runtime.Versioning;
 using HarmonyLib;
 using KSP.Localization;
 using KSP.UI;
 using KSP.UI.Screens;
 using UnityEngine;
-
-[assembly: AssemblyTitle("ASS_BodyFix")]
-[assembly: AssemblyDescription("Celestial-body display, cameras, KSC terrain recovery, launch sites, EVE map clouds, stellar radiation and automatic stellar lighting, configurable visual ellipsoids and gas giant descent.")]
-[assembly: AssemblyVersion("1.7.2.0")]
-[assembly: AssemblyFileVersion("1.7.4.0")]
-[assembly: KSPAssembly("ASS_BodyFix", 1, 7)]
-[assembly: TargetFramework(".NETFramework,Version=v4.7.2")]
 
 namespace ASSBodyFix
 {
@@ -27,6 +19,7 @@ namespace ASSBodyFix
         {
             if (initialized) return;
             initialized = true;
+            TerrainLoading.OnMainMenu();
             var harmony = new Harmony("AfterSolarSystem.ASS_BodyFix.ParameterPanel");
             Install(harmony, "CreatePhysicalCharacteristics", typeof(PhysicalPanelPatch));
             Install(harmony, "CreateAtmosphericCharacteristics", typeof(AtmosphericPanelPatch));
