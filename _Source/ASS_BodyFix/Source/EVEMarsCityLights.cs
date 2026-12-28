@@ -17,20 +17,31 @@ namespace ASSBodyFix
                    scene == GameScenes.SPACECENTER;
         }
 
-        internal static bool Configured(ConfigNode[] configs)
+        // Read the current ASS body folder from the EVE node. KSP texture URLs
+        // are extensionless. Accept only the expected ASS mask on this body.
+        internal static string OverlayFolder(ConfigNode[] configs, string body, string mask)
         {
-            const string mask = "AfterSolarSystem/Textures/_EVE/MarsCity/MarsCityMask";
-            if (configs == null) return false;
+            const string root = "AfterSolarSystem/Textures/_EVE/";
+            if (configs == null) return null;
+            string suffix = "/" + mask;
             foreach (var cfg in configs)
             {
                 foreach (var obj in cfg.GetNodes("OBJECT"))
                 {
-                    if (obj.GetValue("body") != "Mars") continue;
+                    if (obj.GetValue("body") != body) continue;
                     var tex = obj.GetNode("cityLightsMaterial")?.GetNode("_CityOverlayTex");
-                    if (tex?.GetValue("value") == mask) return true;
+                    var url = tex?.GetValue("value");
+                    if (url == null || !url.StartsWith(root, StringComparison.Ordinal) ||
+                        !url.EndsWith(suffix, StringComparison.Ordinal) || url.Contains("/../")) continue;
+                    return url.Substring(0, url.Length - mask.Length);
                 }
             }
-            return false;
+            return null;
+        }
+
+        internal static bool Configured(ConfigNode[] configs)
+        {
+            return OverlayFolder(configs, "Mars", "MarsCityMask") != null;
         }
 
         private static bool CityLightsLoaded()
