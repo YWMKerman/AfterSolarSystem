@@ -97,7 +97,9 @@ If you’re short on graphics memory, try the base pack first. Fly a short circu
 ***
 
 #  ***Installation***
-![main](https://github.com/user-attachments/assets/a5dae1f4-402a-4fef-afb6-33d50d8e2b43)
+
+<img width="6722" height="2700" alt="main" src="https://github.com/user-attachments/assets/05379fcb-b462-4bf7-9be3-2c1b10acd570" />
+
 ### ***Requirements***
 - [AfterSolarSystem](https://github.com/YWMKerman/AfterSolarSystem/releases)
 - [Kopernicus](https://github.com/Kopernicus/Kopernicus/releases)
