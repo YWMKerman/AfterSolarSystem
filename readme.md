@@ -10,37 +10,40 @@ _<p align="right">- 《夜空中最亮的星》 </p>_
 ***
 # ***Introduction***
 
-  `AfterSolarSystem` (`ASS` for short) This is a KSP plugin that allows you to witness the last glorious moment of the sun in a parallel montage method, and also a fan work of `RealSolarSystem` and `BeforeSolarSystem`.
+**About 7.23 billion years from now, humanity calls Mars home.** The Sun now shines so brightly that even the icy moons of the outer Solar System are beginning to feel its warmth.
 
-  `AfterSolarSystem` is set roughly 6.1 billion years in the future, with the Sun in its subgiant phase. As it expands and grows brighter, increasing solar heating is beginning to transform the icy worlds of the outer solar system.
+*After Solar System* (ASS) is a planet pack for *Kerbal Space Program* inspired by *RealSolarSystem* and *BeforeSolarSystem*. Simulations of stellar evolution and planetary orbits helped me imagine how our Solar System might change as the Sun grows older. I’ve also taken a few creative liberties. What if we had time to turn Mars into a second home? And what might we still recognize if we went back to Earth?
 
-As warming releases volatiles from the ice, Europa, Ganymede, and Callisto have begun to develop thin atmospheres. Their surfaces remain cold and frozen, marked by fractures, troughs, and ancient impact scars. Europa's weakening geological activity leaves its surface rougher and less frequently renewed, while Ganymede and Callisto retain vast expanses of ice and rock beneath their tenuous skies.
+By default, you launch from a terraformed Mars. The air is breathable, and beyond the space center lie forests, cities, and oceans. The planet that once sent the first rovers here is now one of the hardest places to visit.
 
-Farther out, Titan's former methane lakes have evaporated as temperatures rise, leaving dry lakebeds, ancient shorelines, and channels that preserve evidence of past liquid flows. Methane released into its atmosphere contributes to a changing climate, but the surface remains deeply cold and its water ice is still frozen.
+Earth’s oceans have evaporated. A thick blanket of water vapor traps heat in an extreme greenhouse effect. If you can get a probe through the clouds and down to the surface, you can explore the ruins of launch towers, airport terminals, and railway stations. At one platform, a train still waits. You can even read where it was going.
 
-Around Neptune, warming has begun to melt some of Triton's nitrogen ice. Small, scattered lakes of liquid nitrogen occupy a few low-lying depressions among its broad, smooth ice plains, beneath a thin nitrogen atmosphere. Most of the plains remain solid ice, so finding these isolated lakes is part of the journey.
+Farther from the Sun, Europa, Ganymede, and Callisto have begun to develop thin atmospheres as warming releases gases from the ice. Their surfaces remain frozen. As geological activity on Europa slows, older fractures survive longer between episodes of resurfacing. On Ganymede and Callisto, troughs and impact scars stretch across vast expanses of ice and rock.
 
-Beyond Neptune, the Sun's influence reaches even the distant trans-Neptunian objects. Stronger sunlight gradually releases frozen volatiles through sublimation, giving some of these remote worlds tenuous atmospheres and changing landscapes.
+Titan’s methane lakes have evaporated, leaving dry lakebeds, ancient shorelines, and winding channels. You can still trace the courses of rivers across a landscape cold enough for water ice to remain solid.
 
-The four rocky planets in the On the other hand solar system are now heading towards hell. The Earth, once our home, has become a scorching hot world as its oceans boil and evaporate under the influence of the sun and its atmosphere disappears. As for Mars, which is a little further away, although the last humans still reside here at this moment, the environment on Mars gradually becomes harsh: the oceans begin to approach the boiling point and the temperature soars. It won't be long before it will become hell.All humans residing on Mars will be forced to leave Mars and go to Titan. However, going to Titan is not the best option, because there are only less than 100 million years of worlds left for us there, so leaving the solar system is the best option.
+On Triton, some of the nitrogen ice has begun to melt. Small lakes of liquid nitrogen occupy a few low-lying depressions, and finding one among the broad ice plains is part of the journey.
+
+Even beyond Neptune, the brighter Sun has begun to turn frozen volatiles directly into gas, giving some of the most distant worlds tenuous atmospheres.
+
+But here on Mars, we’re running out of time.
+
+The Sun has only just entered its red giant phase, and already our oceans are getting warmer. As more water evaporates, the extra water vapor strengthens the greenhouse effect, driving temperatures even higher. It won’t be long before Mars, too, becomes uninhabitable.
+
+When we left Earth, we knew where we were going. Where do we go this time?
 
 ***Let's take action.***
 
-## ***Advantages Compared to RealSolorSystem***
+## ***Optional scenarios***
 ![Uranus_island](https://github.com/user-attachments/assets/c01a3aa0-a3d2-47c7-8da4-c999a106c4eb)
 
-AfterSolarSystem explores the solar system during the Sun's subgiant phase, and allows users to enable or disable sci-fi scenarios in    "***Settings.cfg***"   These include allowing you to dive into the core of an ice giant like Neptune, hypothesize that the Sun has captured a super-Earth, explore the distant ninth planet, and more.  In addition to these, you can also visit the ruins and huge vegetation on Titan, or move your space center to the satellites of these gas planets, such as Callisto, Titan.    Of course, by default, the game will start from Mars, which is already habitable.
+Mars is the default homeworld. Before starting a new save, you can change your starting point or enable optional scenarios in [`Settings.cfg`](Settings.cfg).
 
-
-ASS ensures the minimum occupation of system resources by allocating resources as reasonably as possible, while showing the most powerful visual effects to the greatest extent possible so as to reach at least the level of RealSolarSystem+RVE，So, how does it optimize your system resource usage?
-
-1. The texture resolution is customized for each celestial body depending on the specific characteristics of the planet.
-2. The features on the planetary surface are compressed to the maximum extent without affecting the visual effect.
-3. Most unnecessary collision boxes are turned off to further optimize performance.
-4. The cloud shadows will be turned off and the cloud sampling rate will be made lower if you have `StockVolumetricClouds` or `EnvironmentalVisualEnhancements` installed.
-5. ASS avoids loading invisible celestial bodies by adopting the `OnDemand` loading method.
-
-ASS balances performance and visual effects so that low-performance computers can run it smoothly.
+| Setting | Default | What you can change |
+| --- | --- | --- |
+| `HomeWorldName` | `Mars` | Set this to `Titan` to start at a space center on Saturn’s largest moon. |
+| `DeeptoIceGiant` | `False` | Set this to `True` to explore the deep interiors of Uranus and Neptune. |
+| `ThePlanetNine` | `False` | Set this to `True` to add the hypothetical Planet Nine. |
 
 ***
 
@@ -71,16 +74,25 @@ ASS balances performance and visual effects so that low-performance computers ca
 - External visual mods (RVE, RSSVE, EVO, etc.)
 - External planet mods (RealSolarSystem, AfterKerbin, BeyondHome, etc.)
 
-## ***Hardware requirements***
+## ***Performance and hardware***
 
-I used R9-5950X + 32GB RAM + RTX2080Ti and MacBook Pro A2442（AppleSilicon M1 Pro  32G RAM）to make and run my mod.  
+I choose texture resolution and compression separately for each world. Some worlds use 16K maps to preserve features such as narrow valleys and crater rims. Smaller maps save memory where the difference is harder to see. Kopernicus loads supported maps on demand, so the size of the texture folder alone tells you little about peak VRAM use.
 
-But I suggest that your hardware environment needs to meet the following requirements:
+### Dedicated graphics memory
 
-- ***CPU has at least 4 cores and 8 threads.***
-- ***At least 16-32GB or more RAM***
-- ***Have a graphics card with at least 1-2GB VRAM.***
+| Configuration | VRAM | What to expect |
+| --- | --- | --- |
+| Tested on a Radeon Pro 5300M | 4 GB | The space center, tracking station, and flight scenes loaded on this Mac. Frame rates and visual effects may vary. |
+| Base planet pack | 8 GB | Suggested starting point for full-resolution textures without optional visual mods. |
+| Volumetric clouds, Scatterer, and Parallax Continued together | 12–16 GB | This range leaves more room for demanding scenes, particularly at high display resolutions. |
 
+These figures are guidelines. I haven’t established a minimum VRAM requirement or benchmarked every combination of visual mods. Apple silicon shares memory between the CPU and GPU, so the dedicated VRAM figures don’t translate directly to those Macs.
+
+For system memory, I suggest 16 GB to start and 32 GB if you plan to use several visual mods. I recommend a CPU with at least four cores and eight threads.
+
+I’ve also developed and run ASS on a Ryzen 9 5950X with 32 GB of RAM and a GeForce RTX 2080 Ti, and on a MacBook Pro with an M1 Pro and 32 GB of unified memory.
+
+If you’re short on graphics memory, try the base pack first. Fly a short circuit around the space center, then add visual mods one at a time and repeat the flight to see how each affects your frame rate.
 
 ***
 
@@ -95,8 +107,17 @@ But I suggest that your hardware environment needs to meet the following require
 
 **↑ Download the files above and unzip them, then copy them into [KSP_Root]/GameData**
 
-#### ***before opening the game:***
-- If you installed [Principia](https://github.com/mockingbirdnest/Principia), you must ***DELETE*** the file named "*initial_state_jd_2433282_500000000*" !!! It is located in "GameData/Principia/real_solar_system"
+#### ***Before launching KSP with Principia***
+
+If you use [Principia](https://github.com/mockingbirdnest/Principia), close KSP and check for this file in your KSP installation.
+
+```text
+GameData/Principia/real_solar_system/initial_state_jd_2433282_500000000.cfg
+```
+
+ASS supplies its own initial positions and velocities for the Solar System. If the file above exists, move **only that file** to a backup folder outside `GameData` before launching KSP. Leave the rest of `real_solar_system` in place, including `gravity_model.cfg` and `sol_numerics_blueprint.cfg`.
+
+If the file is absent, you can skip this step. Check again after updating or reinstalling Principia.
 
 #### ***In-game settings***
 
@@ -108,13 +129,25 @@ But I suggest that your hardware environment needs to meet the following require
 ![Venus](https://github.com/user-attachments/assets/c6bd1816-c96a-423e-b975-3a63df90e46d)
 ## ***Questions and Answers***
 
-### **Q: Isn’t the Sun’s lifetime about 10 billion years? Why does AfterSolarSystem start at around 6.1 billion years in the future?**
+### **Q: If the Sun spends about 10 billion years on the main sequence, how can ASS take place another 7.23 billion years from now?**
 
-A: The often-quoted “10 billion year lifetime” refers only to the Sun’s main-sequence phase, when it steadily fuses hydrogen into helium. After this, the Sun enters new evolutionary stages—subgiant, red giant, and asymptotic giant branch (AGB)—before finally becoming a white dwarf. These later phases together last only a fraction of the Sun’s total lifetime, but they are also the most dramatic and transformative.
+The two numbers use different starting points. The first describes how long the Sun spends fusing hydrogen in its core. The second measures time from the present day, when the Sun has already spent billions of years on the main sequence.
 
-In AfterSolarSystem, the setting begins roughly 6.1 billion years in the future, with the Sun in its subgiant phase. This setting balances the mod's imagined future with gameplay: the inner planets are heating up, while icy moons and dwarf planets develop new atmospheres and changing volatile cycles. Much greater stellar expansion still lies ahead.
+The [solar model in ASS](Config/11_StellarRadiation.cfg) uses a snapshot **7.23433 billion years in the future**. The extra digits identify the snapshot. We can’t predict the Sun’s evolution to that precision. I picked this stage because you can walk across a dry lakebed on Titan and then go looking for newly formed lakes on Triton.
 
+### **Q: Where did Earth get a 250-bar atmosphere? Did you make that up?**
 
+Imagine standing on the floor of the Pacific. The ocean is gone. How much of it is now over your head?
+
+As the Sun brightens, the oceans warm and more water evaporates. Water vapor absorbs infrared radiation, so the planet loses heat less easily. That brings more warming and more evaporation. If Earth absorbs more sunlight than its moist atmosphere can radiate back into space, a [runaway greenhouse](https://www.nature.com/articles/ngeo1892) can vaporize the oceans.
+
+The sheer weight of that water matters. Today’s oceans contain roughly **1.4 × 10²¹ kg** of water. If all of it became steam and stayed on Earth, its weight alone would produce [about **270 bar** of surface pressure](https://ntrs.nasa.gov/api/citations/19910013664/downloads/19910013664.pdf#page=3).
+
+Some of the atmosphere could also come from the ground beneath you. Limestone, for example, stores carbon in the mineral calcite. Under intense heat, [reactions in carbonate-bearing rocks](https://iopscience.iop.org/article/10.3847/1538-4357/ab9362/meta) can release CO₂. If that gas reaches the atmosphere, it can strengthen the greenhouse effect.
+
+The big uncertainty is how much water Earth would keep. Sunlight can split water molecules high in the atmosphere, letting [hydrogen escape into space](https://www.nature.com/articles/ncomms10627). Over billions of years, Earth could lose much of its water before the Sun even becomes a subgiant.
+
+For [Earth in ASS](ASSKopernicus/01_Planet/03_Earth/03-0_Earth.cfg), I chose a future in which about **72% of today’s ocean mass** is still present as steam. With the carbon dioxide and nitrogen in the model, the total surface pressure comes to **250 bar**. By number of molecules, the atmosphere is about **89.6% water vapor, 10.2% CO₂, and 0.2% nitrogen**. The greenhouse effect is real. The amount of water left, the carbon released from rocks, and the survival of those old railway stations are all part of the story.
 
 ### **Q: Why does the Sun look so small in the AfterSolarSystem mod? Shouldn’t its radius expand to Earth’s orbit at the end of its life?**
  
@@ -127,7 +160,7 @@ In AfterSolarSystem, the setting begins roughly 6.1 billion years in the future,
  -	Rendering issues – Kopernicus unloads objects beyond ~70–80 AU. With a main-sequence star, this isn’t a problem since the Sun is small and dim from that distance. But if the Sun were 1 AU in size, its disk would still appear huge and bright, yet Kopernicus would remove it from the sky. Meanwhile, Scatterer’s lighting and sunflare effects would remain, creating a very strange visual mismatch.
 - Scientific plausibility vs. fun – A 1 AU red giant would also strip away the ice and atmospheres of most outer moons and dwarf planets, leaving almost everything as bare rock or lava worlds. That might be realistic, but it would also make the game visually monotonous and less engaging.
 
-For these reasons, ASS focuses on the Sun's subgiant phase. Mercury is heating rapidly, but most of its surface remains solid rock. Europa, Ganymede, and Callisto have developed thin atmospheres above their still-frozen terrain. Titan's former methane lakes have dried up, while some of Triton's nitrogen ice has melted into scattered small lakes among the ice plains. These different responses to an evolving Sun give each destination its own character and offer a varied setting for exploration.
+For these reasons, I set ASS at the very beginning of the Sun’s red giant phase. Mercury is heating rapidly, but most of its surface remains solid rock. Europa, Ganymede, and Callisto have developed thin atmospheres above their still-frozen terrain. Titan's former methane lakes have dried up, while some of Triton's nitrogen ice has melted into scattered small lakes among the ice plains. These different responses to an evolving Sun give each destination its own character and offer a varied setting for exploration.
    
 
 ### **Q: Why is Jupiter becoming pale or white in ASS, while Saturn still looks yellow-orange?**
