@@ -51,14 +51,18 @@ ASS balances performance and visual effects so that low-performance computers ca
 
 ### ***AfterSolarSystem is compatible with (or provides support for) the following mods***
 
+#### Visual Enhancement Category
+
 - Scatterer
 - EnvironmentalVisualEnhancements
 - Distant Object Enhancement
 - Parallax Continued 
 - PlanetShine
 - Sigma Replacements (Skybox)
+- ReAtmo
 
-- KerbalKonstructs
+#### KSP-RO Category
+
 - FerramAerospaceResearch
 - Principia
 - Kerbalism
@@ -73,8 +77,8 @@ I used R9-5950X + 32GB RAM + RTX2080Ti and MacBook Pro A2442（AppleSilicon M1 P
 
 But I suggest that your hardware environment needs to meet the following requirements:
 
-- ***CPU has at least 2 cores and 4 threads.***
-- ***At least 8-16GB or more RAM***
+- ***CPU has at least 4 cores and 8 threads.***
+- ***At least 16-32GB or more RAM***
 - ***Have a graphics card with at least 1-2GB VRAM.***
 
 
@@ -84,7 +88,6 @@ But I suggest that your hardware environment needs to meet the following require
 ![main](https://github.com/user-attachments/assets/a5dae1f4-402a-4fef-afb6-33d50d8e2b43)
 ### ***Requirements***
 - [AfterSolarSystem](https://github.com/YWMKerman/AfterSolarSystem/releases)
-- [AfterSolarSystem-Textures](https://github.com/YWMKerman/AfterSolarSystem/releases)
 - [Kopernicus](https://github.com/Kopernicus/Kopernicus/releases)
 - [Better Heightmap Algorithm](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases)
 - [KSPCommunityFixes](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases)
